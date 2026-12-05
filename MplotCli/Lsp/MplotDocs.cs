@@ -1,4 +1,3 @@
-using Antlr4.Runtime;
 using System.Text;
 
 namespace MplotCli.Lsp;
@@ -30,7 +29,7 @@ internal sealed record KeywordDoc(string Rule, string[] Keywords, string Signatu
 
 /// <summary>
 /// Hover and completion docs for mplot keywords. Keep in sync with Mplot.g4 and docs/doc.md.
-/// Plain single-literal tokens missing from here are still offered as completions, without docs.
+/// Keywords in the grammar but missing from here are still listed (see <see cref="LexerLiterals"/>), without docs.
 /// </summary>
 internal static class MplotDocs
 {
@@ -167,7 +166,7 @@ internal static class MplotDocs
         .GroupBy(d => d.Rule)
         .ToDictionary(g => g.Key, g => g.ToArray());
 
-    private static readonly Lazy<List<(string Keyword, KeywordDoc? Doc)>> Completions = new(BuildCompletions);
+    private static readonly Lazy<List<(string Keyword, KeywordDoc? Doc)>> Keywords = new(BuildKeywords);
 
     /// <summary>Docs for a rule. When several entries share a rule, pick the one matching the rule's first token.</summary>
     public static KeywordDoc? ForRule(string rule, string startText)
@@ -182,9 +181,25 @@ internal static class MplotDocs
 
     public static KeywordDoc ArrayModifier(string text) => text == "cycle" ? Cycle : Repeat;
 
-    public static IReadOnlyList<(string Keyword, KeywordDoc? Doc)> CompletionKeywords() => Completions.Value;
+    public static IEnumerable<(string Keyword, KeywordDoc? Doc)> CompletionKeywords() =>
+        Keywords.Value.Where(k => k.Doc?.Kind != KeywordKind.Hidden);
 
-    private static List<(string, KeywordDoc?)> BuildCompletions()
+    /// <summary>
+    /// Every word keyword with its kind, for generating editor syntax files (`mplot keywords`).
+    /// Undocumented keywords count as options, as they do for completion.
+    /// </summary>
+    public static IEnumerable<(string Keyword, string Kind)> KeywordKinds() =>
+        Keywords.Value.Where(k => IsWord(k.Keyword)).Select(k => (k.Keyword, k.Doc?.Kind switch
+        {
+            KeywordKind.Command => "command",
+            KeywordKind.Color => "color",
+            _ => "option",
+        }));
+
+    private static bool IsWord(string text) => text.Length > 0 && char.IsLetter(text[0]) && text.All(char.IsLetterOrDigit);
+
+    /// <summary>Each keyword once, with the first doc that lists it.</summary>
+    private static List<(string, KeywordDoc?)> BuildKeywords()
     {
         List<(string, KeywordDoc?)> items = new();
         // 'stdin' is a grammar token, but no element accepts it yet.
@@ -194,20 +209,14 @@ internal static class MplotDocs
         {
             foreach (var keyword in doc.Keywords)
             {
-                // Hidden keywords are still marked seen so the vocabulary pass below doesn't re-add them.
-                if (seen.Add(keyword) && doc.Kind != KeywordKind.Hidden) items.Add((keyword, doc));
+                if (seen.Add(keyword)) items.Add((keyword, doc));
             }
         }
 
         // Catch keywords added to the grammar but not documented here yet.
-        var vocabulary = (Vocabulary)MplotLexer.DefaultVocabulary;
-        for (int i = 1; i <= vocabulary.getMaxTokenType(); i++)
+        foreach (string literal in LexerLiterals.All())
         {
-            string? literal = vocabulary.GetLiteralName(i);
-            if (literal is null || literal.Length < 3) continue;
-
-            string keyword = literal[1..^1];
-            if (keyword.All(char.IsLetterOrDigit) && char.IsLetter(keyword[0]) && seen.Add(keyword)) items.Add((keyword, null));
+            if (IsWord(literal) && seen.Add(literal)) items.Add((literal, null));
         }
 
         return items;

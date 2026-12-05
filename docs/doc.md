@@ -14,6 +14,7 @@ mplot [-g] [-s STRING]* FILE
 mplot -d FILE
 mplot -h | --help
 mplot --headers FILE
+mplot keywords
 mplot lsp
 mplot -V | --version
 
@@ -24,6 +25,7 @@ OPTIONS
  -s STRING Add a string argument (used as sargXX in code)
 
 COMMANDS
+ keywords  Print every keyword as KIND<tab>KEYWORD, for editor syntax files.
  lsp       Run the language server over stdin/stdout.
 ```
 

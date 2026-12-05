@@ -16,6 +16,12 @@ internal static class Program
     {
         if (args is ["lsp", ..]) return LspServer.Run();
 
+        if (args is ["keywords", ..])
+        {
+            foreach (var (keyword, kind) in MplotDocs.KeywordKinds()) Console.Write($"{kind}\t{keyword}\n");
+            return 0;
+        }
+
         Console.OutputEncoding = MplotEncoding.Utf8;
 
         int i = 0;
@@ -329,6 +335,7 @@ internal static class Program
         Console.Write("mplot -d FILE\n");
         Console.Write("mplot -h | --help\n");
         Console.Write("mplot --headers FILE\n");
+        Console.Write("mplot keywords\n");
         Console.Write("mplot lsp\n");
         Console.Write("mplot -V | --version\n");
         Console.Write('\n');
@@ -339,6 +346,7 @@ internal static class Program
         Console.Write(" -s STRING Add a string argument (used as sargXX in code)\n");
         Console.Write('\n');
         Console.Write("COMMANDS\n");
+        Console.Write(" keywords  Print every keyword as KIND<tab>KEYWORD, for editor syntax files.\n");
         Console.Write(" lsp       Run the language server over stdin/stdout.\n");
         Console.Write('\n');
         Console.Write('\n');
