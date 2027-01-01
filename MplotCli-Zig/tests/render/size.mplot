@@ -1,0 +1,11 @@
+w 3-1/2 h 2-1/4 dpi 200 fs 7
+font "Arial"
+lm 8 rmargin 6
+start
+1 1000000
+2 2500000
+3 1500000
+end
+line
+yf "%.1e"
+postscript eps

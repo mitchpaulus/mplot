@@ -1,0 +1,12 @@
+ct "Every separator"
+f "data/semicolon.txt" "data/waves.txt" "data/points.tsv" "data/quoted.csv"
+sep ";" whitespace tab csv
+skip 0 0 0 2
+x 1 1 3 3
+y 2 2 3 3
+s "semicolon" "words" "tabs" "quoted"
+o* line line cycle
+lw 2*
+xlow 0 yr -2:24
+black red ccgray blue
+xhigh 12

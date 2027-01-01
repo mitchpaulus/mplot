@@ -1,0 +1,9 @@
+ct "Small numbers"
+start
+0.00001 12345678
+0.00002 12345679
+0.00004 12345677
+end
+xy o
+grid
+colordata

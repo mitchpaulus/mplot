@@ -1,0 +1,12 @@
+ct "Scatter with filters"
+f "data/points.tsv"*
+x 1* y 2 2 2
+scatter*
+fcircle plus square
+ignore $3 0.33 >
+ignore $3 0.33 <= $3 2 3 / > or
+ignore $3 0.67 <
+rgb 31 119 180 rgb 200 30 30 ccgray
+s "low" "middle" "high"
+aboveright
+xl "First" yl "Second"

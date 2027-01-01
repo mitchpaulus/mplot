@@ -1,0 +1,10 @@
+ct "Daily temperatures"
+f "data/weather.csv"*
+x "date" *
+y "High Temp" "Low Temp"
+tf "yyyy-mm-dd"
+line*
+red blue
+yl "Temperature (°F)"
+g
+bl

@@ -1,0 +1,9 @@
+svg
+dpi 300
+font "Arial"
+fs 8
+out "plot.svg"
+START
+1 2
+3 4
+END

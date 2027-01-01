@@ -1,0 +1,7 @@
+ct "Beside the plot"
+f "data/waves.txt"*
+x 1* y 2 3 4
+line* o plus nomarker lw 1*
+ccblue ccmaroon ccgreen
+s "Supply air temperature of the first air handling unit in the east wing" "Return" "Outdoor"
+right

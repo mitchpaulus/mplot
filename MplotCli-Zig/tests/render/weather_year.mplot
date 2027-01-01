@@ -1,0 +1,11 @@
+ct "One summer, with ISO dates"
+f "data/weather.csv"
+x "date" y "High Temp"
+isodate time
+tf "%Y-%m-%d"
+xr 2024-06-01 : 2024-09-01
+xhighlight 2024-07-04 2024-07-08 #ffe0e0
+text "Holiday" 2024-07-06 108 n
+xf "mmm d"
+line filledcircle lw 2
+yr 60:110

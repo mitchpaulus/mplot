@@ -1,0 +1,390 @@
+ignore cycle $y\n0< s"C:\\\\d\\n" " z " cycle\nbarwidth // y 1 " \n4 -\t\r\n2 /2 *line point ccllcyellow ccllcgray arrow 20\n/ 5 {- c "x" -} 100\n0 - 2 / 4 3 ----- nodash
+postscript eps binwidth 100 fs 60 w {- c "x" -} 59\n
+dpi\n59\n#abD89c *xstep 12 /3 binsize * 10 m filled --- xtics 0 3/2 // y 1 " \n5 xticlabels "q""q" "q" "q" "q""q" ignore cycle + 3.14159 dash\ndash ignore cycle 7 f {- c "x" -} sarg0 " z ""," cycle s "--"\n"--" bs 20 ycol 4 {- c "x" -} 2024
+annotation {- c "x" -} "out.png" 3 10 ---\nytics 3 , 20 - 3 / 6 - 2024 / 3\t\r\nxexp $2 60 $4\n>\n= cmd * "--"\nfsquare arrow 4 {- c "x" -} - 1 / 2 2024 5 {- c "x" -} -\n4 / 4 svg\n
+f "--"\n# 1 cycle file "a" # // y 1 " \n4 "//" "yyyy-mm-dd"\n# 4 cycle yexp "_^{x}"\nyexp "b c" xmax\n- 255 ignore\n20 "é €"\n* $2 ".-" > -\nxr2 2024-08-08 0001-09-03 T04:17
+black ccllcblue dash solid s"a" ( sarg2 "yyyy-mm-dd" ) ycol "out.png" ( sarg1 "//") labels "," " z "x 2 1 skip 2 cycle y1 y2\n
+ps eps ytics2 -\n3, 20\n- 2 / 8 12\n--- fontSize 1 binsize\n- 2\n* xhighlight - 23 300\n
+,\n* fstep hist f sarg1\n"b c" x\n3 1 * time bs 3 square cycle s sarg3 ".-" *
+postscript eps CSV *\n
+ycol 100 1 cycle line line\npoint\npoint filledsquare square fcircle filledcircle y1\ny2 y2 y2 ccllcyellow ccblue ccllcgreen\nccyellow\nf "é €" ","\n"--"\n"x\\"y" lw 59 5 cycle s "out.png"\t\r\n"*" "x\\"y" "_^{x}" ignore *\n$y 0 {- c "x" -} <\n
+, {- c "x" -} * ycol 12 x 12 lw\n1\nsolid\ncycle
+x2limit 300* annotation nw "*" e - 2024 9999-04-04 T00:17\nw lmargin 2\n-\n1 / {- c "x" -} 2\ndashtype cycle ".-"\n
+ycol 3 ymin 23 / 3\t\r\nfilled hist black
+csv ytics 7 : 60 2024 // y 1 " \ndt ".-"".-" --- xcol\t\r\n0 59"\n" yrect -\n7\n- 100 - 1\n/ 6 #5f84c6\n
+rectx - 300 59
+ycol ","\n100 "file.csv"arrow 300 300 -\n1\n/ 2 // y 1 " \n4\n2024 solid dash cycle s ( sarg3 ".-" ) * ws * ccllcgreen cycle lw 12 1 23 plus fsquare plus f "\n"sarg1 "%Y"\n
+ignore $3 // y 1 " \n"_^{x}" - $3 <= 5 < rectx 59\n4
+barwidth * 60 * s // y 1 " \n"" sarg2\n"%Y" * arrow 23\n5 / 2 4 -\n1\n/ 2 2024 / 5 note "\n" - 23 7\nannotation 7 23"\n"xlow *\n
+xlabel"é €" {- c "x" -} fo "file.csv"fo "" font ".-"
+font\n"file.csv" ----- command "--" ","
+y2\n* fsquare ycol 23\nRGB 12 12\n0 red s // y 1 " \n".-" "sarg"lmargin\n3 - 1\n/ 4\nhist fstep cycle\n
+xticadd 4 - 2 / 2 line * line ignore $2 text ".-" 3 -\n23\n
+RGB 255\n0 255\narrow - 20 - 3 - 3 / 4 - 12 {- c "x" -} / 4\n23\n- 1/ 2 ytics- 255 /\n5 2\n/ 2 2 top red\n-----\t\r\nccblue fo " z "\nxlabel2 "*" xlabel2 sarg2\nxstepwidth 300 {- c "x" -} rm\n20 /\t\r\n3
+annotation 0 /\n4\n- 23 / 3 "file.csv"yrect\n-\n59\n2024-06-06 T10:06:10 RGB // y 1 " \n0 12 255\n
+nomarker y2 y1\n* filledcircle f\n"a" ycol 100 * point point cycle\n
+y2limit auto * xhighlight\n3 2024-09-01 RGB 255 12\t\r\n12 // y 1 " \narrow 300 - 0 - 3 / 8 100 // y 1 " \n23 /\n4\ndash addxtic - 255 /2 " pad "
+y1\ncycle s ( sarg3"é €"\n) sarg2\nfstep* solid\ndash xtics 5 : - 10 - 2 /6 3 tab *skip 10 3\ny2 y "" 10\n
+bs\n60 y2 y1 * f\n"--"\n".-"\n"out.png" ".-" solid solid dash solid\nline point fstep fstep s "*"\n*\nignore\n*$y 0 < circle circle cycle\n
+lw 20\t\r\n2024 3 // y 1 " \ncycle ccllcgreen ccllcyellow *\nRGB 99 99 12 line // y 1 " \npoint cycle s "sarg"\n( sarg1 "," ) " " " pad " x 2\n300 10 23 y2\ny2 y2 y2 skip 10 12 23 {- c "x" -} 7 dashtype"."\n* nomarker * {- c "x" -} y 2\n3 0 23\n
+lt 2024 arrow - 12 / 2 255 0\n/ 5 23 y 23 xexp $3\t\r\nnote "--" 10 0 {- c "x" -} se
+bs 255 ycol\n( sarg1 "//" )\t\r\nfo"é €" orange fillsquare fsquare * y2\ns\nsarg1 "\n" "file.csv" cycle note "_^{x}"\nn- 255 23/ 0\ne
+whitespace\n* arrow 1 12\n10 2024\nlt 60 255 0 fo "yyyy-mm-dd" cols 4 fo\n"_^{x}"
+yrect - 7\n59 ccgreen addxtic "--" 60 / 2 {- c "x" -} dt ".-" ccllcgray RGB 255\n99 99\ny2tics 300\n255 59
+Start\na,b\n# c\na,b\nEnd\n yrect\n2024-02-13 1 - 1 /\t\r\n6 ps eps bl xexp * 2\n- \\pi
+yr2 60 1970-03-27 #284f7A xlimit\n5 auto\narrow 7 60 300 59
+dash y sarg3\nrecty // y 1 " \n- 10 / 5 2023-01-06 10:19 RGB 255 99 255\nseries "," "a\\\\" // y 1 " \n# 4\n*\nfcircle * lw 20 y2 , * ignore cycle $y 0 < blue *
+barwidth 5 {- c "x" -} *\narrow 5 /5 1 / 2 - 20 -\n1 / 4\n5 ylow 2024-06-27\nrows 12 yticlabels "é €" * " "( sarg2 "sarg" ) outtics\nabove
+text // y 1 " \n12\n2000-04-01\nT00:20 e ( sarg1 ".-" ) rectx 1 - 1\n/ 8\n300 - 1 / 4 width 20 - 2 /\n2 l\n"b c" "\n" postscript eps // y 1 " \nlabels\n"a" "{- -}"\n
+solid solid dash s "a"(sarg3 "out.png") ( sarg1 "\n" )"b c" y2 y2 y2 filledsquare filledcircle * x 4\n10 3 y "_^{x}" 59 0\n
+lt 20 cycle\n20 x2range - 100 to\nauto\nccllcblue numrows 255 timeformat "mmm yy"\n
+y * legendcols // y 1 " \n300 text 300 - 3 / 4 12 ( sarg2 "sarg"\n) sw command *\n"{- -}""%Y" dt ".-" cycle cycle
+lt 5*300\n1 RGB 255 99 12\nxticformat "%H"
+fontSize 0 // y 1 " \nignore $x // y 1 " \n,rgb 0 0 0 cycle
+s sarg2\npoint * ccllcmaroon * ycol 7\ndash dash *\nlt\n59\n4 2\n
+yrect 1 1 #55bCa9\nnomarker # 2 ytitle\n"x\\"y"
+start\n\nend \n
+time s " pad " ( sarg2 // y 1 " \n"yyyy-mm-dd"\n) ""\ncycle xtics 0 1\n4 orange black ccyellow\nccllcgreen\nycol 60 "\n" 4 23 // y 1 " \nxticlabels "q" "q" "q"\ncycle\t\r\nx ".-" 23 ( sarg1 "%Y" ) 0 skip 59\n59 cycle y2tics 100 60\n: 4
+ur\ncolordata linewidth 20 cycle *
+cmd"C:\\\\d\\n" "out.png" outtics yformat " "\nxcol cycle 10 "file.csv" RGB 12 99 0 cycle\nannotation " " 0\n0 xticformat "yyy"
+y1 y1 ycol 1\t\r\ncycle fillcircle\nnomarker line point s ( sarg2\n"yyyy-mm-dd" )\n( sarg3 "*" ) ignore *\n$y 0\n< {- c "x" -} f "C:\\\\d\\n" "sarg" // y 1 " \ncycle\nblack cycle\n
+command\n"yyyy-mm-dd" {- c "x" -} arrow 60 // y 1 " \n- 255 0 10 - 3 / 8 text "a"59 9999-06-14
+dashtype cycle xformat"yyyy-mm-dd"
+barwidth {- c "x" -} 7\n- 2 / 2 fo "é €"
+skip 3 23 x 7 0 ycol ( sarg1 "--" )\n4\n* time ignore cycle\n$y 0 <\nlw\n12\n2024 ccyellow ccllcblue s\n"out.png"\n" pad " cycle tab *\n
+x {- c "x" -} "//"\n"C:\\\\d\\n" // y 1 " \n60\ncycle START *\t\n5 6 *\na,b\na,b\nend *\n RGB\n0\n12 12 lw 0 cycle solid\nsolid dash\nsolid\nfilledsquare cycle xticlabels\n"q""q" "q""q" "q"\nxtics\n0\t\r\n1 2 y 10 cycle\nignore *\n$y 0\n< --- {- c "x" -} ccllcgray *highlightx 300 - 2 / 6 5 / 4 #f404Fe series * #AEfFbc
+fstep\nhist\ncycle ccgray ccllcgreen\ncycle ycol "_^{x}" 4 3 nomarker *
+y 0 7 xticadd2 "%Y"\n5\npostscript eps addxtick2 "%Y"\n59 - 2\n/ 4 g ignore\n$2 ylim2\n-\n7 59 - 1 /\n2
+s sarg2 sarg1 * point {- c "x" -} point cycle solid * f "\n" * filled blue ccmaroon * bs\n59 -\n3 / 2\nlw 100
+ylow // y 1 " \n2024-04-13\nyrect - 1\n3 / 5 ccyellow\nblack\n
+y2ticlabels cycle text "%Y" 2024-05-07 20 l text\n"," se 1970-11-23 60 Start\na,b\n3\t4\nEnd\n cols 20 xcol 2024 series "é €" cycle "b c"
+ps\neps rgb 0 0 12 cycle arrow 1 - 2\n/ 8 60 0 1
+#12baeF\ncycle\nsolid * f ""\n"_^{x}""\n" lw\n4 300 cycle ccyellow ccgreen\nccllcgreen s "file.csv"\n( sarg3 // y 1 " \n"C:\\\\d\\n" ) ( sarg2\n"b c" )\ndashtype "- _" cycle\nignore cycle\n$y 0 < fstep fstep point\nycol "\n" 10 23 5 fcircle o\n*
+yf"a"xexp * $1 {- c "x" -} bs 5 * l\n" pad " "" o\n
+xmax 255 - // y 1 " \n1 / 8\n
+command* " z " "a\\\\" ycol\n1 23 255\nignore * $y 0 < ccllcgreen ccllcblue ccllcyellow y2 y2 y1 dash dash * hist line hist bs 2024\n-\n3\n/ 4\n
+yhigh * highlighty 20 255 ccllcgreen above grid xlim2 7 2 - {- c "x" -} 1\n/ 8 ws * line--- y ".-" ccllcblue xtics\n0\n3/2 3 s "x\\"y" lw 2\n4 12 * xticlabels // y 1 " \n"q" "q" {- c "x" -} "q" "q"
+y2r 23 to - 300 - 2 /\n2 dashtype cycle "." ".-"h\n20 Start \r\n3\t4\r\n\r\n1 2\r\nend\r\n\t\r\ny2tics 300 - // y 1 " \n2 / 2 12 3 /\n4 ytickadd 60 "\n" recty 0001-08-03 T02:31:48 100 #fCde1E
+lw 4 4 1 // y 1 " \n100 x 300 60 0 7 h 1 s\n"//" "*" "\n" sarg2 // y 1 " \n, * xhigh 255 -\n2 / 8 f "%Y" "//"\n*
+annotation 60/ 8 12 c "yyyy-mm-dd"\t\r\ncomma top right ignore * $2\n$3\n+\nxtitle "a" cmd * ".-"
+f "a" xticlabels "q" "q" "q" "q"\n"q" "q" cycle\t\r\nxtics 0 3/2 5 y 12\n"\n" ""* ccblue DATA *\t\r\n1 2\r\n# c\r\nthe end x\r\nEnd\r\n
+xlimit2 0\n- 3 / 4\n2 y\n12 255\n","\n*point hist fstep point y1 y2 cycle f"b c"sarg1 // y 1 " \n"%Y"\nsarg1\n
+ycol 2024 0 1 // y 1 " \n*\nskip 255 59 green * x\n( sarg3 "*" // y 1 " \n) 12 f\n(\nsarg1 "é €" ) "file.csv"ignore\ncycle\n$y\n0 < s\n"out.png"\n"--"\n" z "* ycol 100 ".-" fillcircle nomark * dash dash cycle y2 y1\n
+x 60 20 20 s " pad " "{- -}"\ncycle // y 1 " \nfstep hist point bs 300 y\n"*" 5 300 black\nccgray ccllcblue
+xlim 300 / 8 auto xl\t\r\n" pad " labels "é €" "file.csv" {- c "x" -} legendcols\n1 binsize 4\n/6
+labels ","\n","\nxcol 5\nfont "a"\n
+arrow - 4 / 5 20 - 1/ 4 -\n20\nf "%Y""" cycle annotation 20 2024 c sarg1\nlw\n60 23 23\n59 y 4\n"out.png"300 300 ccllcyellow\nblack orange ccllcblue
+binwidth * 2024 / {- c "x" -} 5 * yhigh\n- 10 addytic2 "{- -}" - 10 br ylimit2 - 1 :\t\r\n12 - 1/ 4 keycols 100
+note sarg1\n7 300 - 3 / 4 n
+start *\t\na,b\n# c\n3\t4\nEnd *\n grid rectx 0001-08-27\n16:30:28 23\n
+ps eps s "a\\\\" f "sarg"\ncycle ycol 2024 23 cycle lw 255 l "_^{x}"\n"\n" ccllcmaroon ccllcgray cycle line
+cmd "{- -}" "file.csv" START\r\n\r\nEND\r\n {- c "x" -} font "," postscript eps ytics2 7 - 3\n/ 6 100 - 20 ---\nccllcblue ccllcgreen cycle lw 12\n59 cycle\nxticlabels "q" "q" "q" "q" s\n"é €" " " sarg2 * y 12\n1 x 10 23 "a\\\\" bs 1\n- 1 /\n6\nxtics {- c "x" -} 0 3/2 4 f "--" "out.png" line hist cycle\n
+command "--"\n"a""file.csv"
+xlow *\nx2tics 20 : 0 0 scatter binwidth *\n2 binwidth * 5 - 3 / 8 * yrange2 {- c "x" -} * 2024-09-11 09:42\n
+lw // y 1 " \n255 cycle ycol {- c "x" -} 2 2 5 3 hist fstep\nline line square fcircle nomark circle xticlabels"q"\n"q" "q" "q"\n"q" "q" x 0 "yyyy-mm-dd" "é €" 60 xtics 0 2 5 skip 5 4 7 2024 ignore cycle $y 0 <s " "(\nsarg1 "a" ) cycle\n
+hist cycle keycols 20 s ".-" "//"\n*f "x\\"y"\n"a\\\\"\n"sarg"\n* dash solid* y "a" 5 "" 2\n
+s sarg1\n"\n" ( sarg1 "sarg" ) ycol 4 2024 ","\nbs\n255 dash cycle ignore *\n$x tab * ccgray ccyellow\t\r\ncycle f sarg1 "x\\"y""C:\\\\d\\n" yrect 7 2024 /\n3
+START\n5 6 *\n1 2\nEnd\n boxwidth 100 /4 * xhighlight\t\r\n7 / 3 2024 ccgray fo"file.csv"\n
+f sarg2 ""\nsarg2 xticlabels "q" "q" "q" "q" cycle y1 y1 y1 ycol 2024 255 * s "out.png" cycle xlim {- c "x" -} - 3 - 300 /3\nccyellow ccllcmaroon ccgreen bs 3 fstep line *\nxtics 0 3/2 4
+yexp 10 "" + $1 0.25 $2 /\n!= > fo\n"b c" RGB\n99 99 12 {- c "x" -} cycle point dashtype * arrow 2 10 / 3 5 - // y 1 " \n2 / 2 7 legendrows 10\n
+dash * lw\n2024\n2\n23* y 20\n300 1 fstep point fstep blue orange ccllcgreen
+f "file.csv" "_^{x}" lw\n7 * arrow 20 // y 1 " \n12 - // y 1 " \n2/ 4 60 -\n1 / 8 - 100 // y 1 " \n- 2\n/ 2 xticlabels "q" "q" "q"\n"q"\n"q" "q" "q" s ".-" "//" "{- -}" cycle hist fstep xtics 0 1 3 l " z " "a"ccyellow * ycol "file.csv" "a""*"\n*
+y2 // y 1 " \ny2 hist\nfstep *\ns " " "*"lw 12 0 20 cycle fcircle nomarker , * ycol 60 60 x 1 2
+arrow 10 / 3 0\n1\n60 fcircle dt"."".-"* xticlabels\n"q""q"\n* time blue ccllcgreen\n* s (\nsarg3\n"é €" ) xtics {- c "x" -} 0\n2 2 {- c "x" -} ycol 7\nsarg1 5\t\r\n*
+y2 y1 y2\ny2 y\nsarg1 20 "a\\\\" * lw 59 10 7\n7\nx " pad "\n12\n(\nsarg3 {- c "x" -} "")\n12\nfstep\n* nomarker *
+m {- c "x" -} fillsquare RGB 0 255\n12 *
+dt "- _""."l" " "a"\naddytic2\n20 " z " linewidth 10 arrow 100 - 1 /\n2 - 255/\n3\n-\n2 4 fo "a\\\\" y2
+y 1\n23 "out.png"\nps {- c "x" -} eps ignore $4 $3
+font"//" bs\n* 255 - // y 1 " \n2 / {- c "x" -} 6 *csv * ----- xy * {- c "x" -} outtics hist # 1 linethickness cycle 4 cycle cycle upperright xcol 300 59\nsarg1"yyyy-mm-dd"command * "," "%Y" " "\n
+tab* skip 255 * lw 2024 7 0 cycle fcircle fsquare * ignore * $y 0\n<
+xticlabels\n"q""q""q"\nxtics\n0 1/2\t\r\n5\ns "é €" "a" sarg1"_^{x}" ccllcgreen ccgreen\nccgreen ccllcmaroon\nyexp\n123456789.123456789 ignore *$y 0< dt ".-" "." skip 0 // y 1 " \n12\ncycle\ny 300 23\n23\t\r\n2024\ny2 y2 // y 1 " \ny1 y2\npoint point point fstep
+annotation ne 23 100\n"\n" dashtype* maxrows 255\n
+ytickadd2 12 DATA\nthe end x\nthe end x\nEnd \n highlighty 4 / 3 - 255\nccllcgreen\n
+s "*"(sarg1 "_^{x}"\n) ( sarg2 "//" )\ny2\ny1 y1 s " " ".-"\n"a\\\\" ","\t\r\nccblue\nccllcgray blue nomark o\nnomark f "" "_^{x}" "--" solid\nline fstep fstep ycol "{- -}" 4 cycle ws\n* x "" "b c"\ncycle\n
+, *f (\nsarg2 "file.csv" ) cycle ccmaroon\nccllcblue ccyellow red lw 60 7 10 300 bs 0 x 300 2\n"a\\\\" * nomarker\no circle plus fstep hist hist fstep solid {- c "x" -} dash {- c "x" -} solid\nsolid y 2024 sarg2 5 cycle\nyrange 23 to 2024 {- c "x" -} - 3\n/4 --- y 100"\n" sarg1 fo "//" s"{- -}" "//"\nccblue orange point line f sarg1 " " "a" cycle y1 *\n,\n* {- c "x" -} skip 2024 255 dt "."* cycle
+ymax 1900-06-03\t\r\n04:11 #b3cb84\ncommand " "
+skip {- c "x" -} 10\n60 // y 1 " \n100 60 Start *\t\n\nthe end x\nEND \n bs\n- 4 - 2 {- c "x" -} / 8 point line point point f sarg1 "file.csv"\n"yyyy-mm-dd" * xtics 0 1/2 3 y ( sarg1"" ) ","\n"*" "%Y" // y 1 " \nlw 2024 7 7 cycle black * xticlabels\n"q" "q" "q" {- c "x" -} "q" y2r 0 100 solid solid dash dash
+xexp 2 $1 * $y 2 > * $1 3.14159\n* 123456789.123456789\n0.25 and!=\n< #eCA4DB linewidth 3 cycle\n--- f ( sarg2 "out.png" )sarg1\ncycle s\n(\nsarg3\n"--" ) "file.csv" ws\n*point *bs 300 // y 1 " \n- 1 / 6 ccllcblue // y 1 " \norange * y 12 3 dash\nsolid yl2( sarg2 ",") hist cycle
+text - 255 /\n5 12 "\n" r x " z " 255 s "--" "//" #c5eC6A ycol 255 1 10 *\n---\nfs 255 nodash cycle linewidth 10 whitespace // y 1 " \n*dt "."\n*"." maxcols 59 binsize\n* 10\n
+numrows 100 outtics\nbinwidth 10 upperleft isodate\n
+y 4 *skip 4 10 60\n100 lw\n12 cycle ccblue ccblue green ccblue dash {- c "x" -} solid solid solid f\n"file.csv" "," "x\\"y" cycle\nfstep *\n
+yticadd 5 " pad " ylim 1900-08-18\nT00:37:11 1 command {- c "x" -} * " ""\n" " "
+ymax 10 yticadd\n"a\\\\"2 xcol 12 cycle "*" "," arrow\n3 12 /6\n59 3 -\n3 / 6 dt "- _"\n
+, * text ( sarg3 "yyyy-mm-dd" // y 1 " \n) 7 1970-03-07\nT11:18 l arrow 59\n3 - 3\n/ 6 // y 1 " \n60 - 3\n/ 6 1 dashtype\n"a" // y 1 " \n".-"* arrow 23 0 /\n4 7 - 0\n
+annotation\nnw\n0/4 12\n"//"\ngrid\narrow 300 -\n0 1 1 ccgray\n
+ccblue ccblue *\ns sarg1 "out.png" "\n"\ncycle\nxtics\n0 2 3 y2\ny2 cycle ps eps {- c "x" -} line * ytics2 4 / 5\t\r\n: 255\n1\nxticlabels"q" "q" "q"\n"q" "q" "q"\n"q" time ,\n* ycol 59 100
+y " " " z " 12 time bs 10 -\n2\n/ 8\nhist // y 1 " \nfstep point f "" "file.csv"\n"yyyy-mm-dd" xexp *\n$3 2024 * (sarg3 "é €" ) >\n$4\n4 = "_^{x}" $4 / <= or s ".-" "--"\n"sarg" cycle // y 1 " \ny1 y1 cycle skip 5 2\n5\n
+yrect 10 3 - 1\n/ 4 upperleft lt 12 100\ncycle arrow {- c "x" -} - 4 1 // y 1 " \n- 2 / 4 12\n100 - 3 / 4
+font "C:\\\\d\\n" xy * yticformat "d\\\\h 'x'" f\n"b c" sarg2 # 4 " z " d\n10\n
+yl2 "é €" xhighlight {- c "x" -} 300 300 RGB\n12 99\n99 cycle xtics 2024 - 0 - 12 / 3 sep // y 1 " \n"é €"# 3 right\nl "%Y" "C:\\\\d\\n"\n
+ignore cycle $y 0 < o s ( sarg1"--" ) "//"\ncycle bs 2 - // y 1 " \n2/ 2 f "{- -}"\nx 4\n* fstep // y 1 " \nhist cycle solid
+ccllcgray red\nccllcgray skip\n100 2024 255 * // y 1 " \nycol ( sarg1 "file.csv" ) 59 60 square cycle cmd *\n"{- -}"\n"%Y" ".-"\n
+plus\n#\n4
+yhigh auto\nbs 12\n/\n8* ignore\n".-" 2 > arrow 12 3 10\n- 59 scatter --- fstep hist\nfstep line\nccllcblue ccyellow green ccllcgray y2 y1 y2\ny1\nycol 12\n"b c" *\n
+ws* ycol\n59 o cycle skip 5 3 12 cycle\ns\n"é €" bs 1\n/ 3\n
+fo "--"\n
+histogram DATA \r\n3\t4\r\nend\r\n ignore * $y 0 < skip 60\n60 100 ws* ycol sarg2 5 "b c"\ncycle
+xstep 23 - 2 /\n6 RGB 12\n255 0 cycle xlim2 3 to *\n
+arrow\n255 - 3 / 4 7 - 1 /\t\r\n8 255\t\r\n- 5/ 6 s ( sarg1 "," )"\n" "_^{x}" bs - 300 - 1 / 4 fillcircle filledsquare fcircle black orange * y1\n* f sarg02 "," "file.csv" cycle x 60 0"\n" yexp\n$x y"\n" 2 cycle fstep line line\n
+RGB 99 0 12\ncycle\n
+lw\n2024 tab *\ndash\nsolid *\nskip 5 y 1 point x 100\n3\ncycle y2
+ignore cycle\t\r\n$y 0< s"C:\\\\d\\n" " z " cycle barwidth 4 -\n2 / {- c "x" -} 2\n* line point ccllcyellow ccllcgray arrow 20 /\n5 legend 0 - 1 / // y 1 " \n4 3 -----nodash\n
+x2tics\nylim 23 12 -\n0 // y 1 " \n,
+skip // y 1 " \n7 y2label 23(\nsarg3 "out.png" )\nycol 3 s 23 "*" * cmd"x\\"y" hist line\nhist\n
+x 23\n"b c" "b c"1\t\r\nfillsquare "b c" nomark *\nskip 5 *\nfstep hist {- c "x" -} fstep fstep ,\n*\ny {- c "x" -} 2024 "_^{x}" sarg1 60\n12 ignore - -\n+ $4 $1 f "%Y" {- c "x" -} ".-" "%Y"\nbarwidth y1 y2 y1 y2
+ymax 20 - 1 /\n6 arrow 10 4 /255 0 - 2 / 2 xtickadd 2 xticformat\n"%.2f"h 1 / 4\n
+dt cycle cycle xhighlight 20 4 xrect ignore\n20\n"é €"\n* $2 ".-" > - 2024-08-08 0001-09-03\nT04:17 ignore * 1.5 " "!= $y < $y <=maxcols\n20
+lw xstep x2limit ccllcyellow hist x\n10 s\n"x\\"y" rgb // y 1 " \n12\n12 12 {- c "x" -} * skip 255\n
+f (sarg1 0 {- c "x" -} "--" ) * ytics2 e - 0 - 3 /6\n1 - 2 {- c "x" -} / 8\nhist point cycle s\n( sarg2 "yyyy-mm-dd" )\nsarg2 ( sarg1 ".-" )\nul ycol\n3 2 2024 *
+y "*"\n2024 59 ignore\n*\n$y 0 <\nf fstep line point y2 y2 y1 0 f ( // y 1 " \nsarg3 "--" // y 1 " \n)"--" cycle circle * s"yyyy-mm-dd" "x\\"y""{- -}"\n
+ycol {- c "x" -} 5 sarg1\n"--" 23\t\r\ntab * ycol "sarg"sarg1 line point hist\ntext\n".-"23 {- c "x" -} - 3 / 8 - // y 1 " \n100 f "%Y" "_^{x}" sarg2 cycle\nskip 100 300\n10\t\r\n255 // y 1 " \ns "," "\n" {- c "x" -} sarg2 "*"
+ycol 20 ignore\ncycle / // y 1 " \n$y 0 < circle\nhighlighty 59\n/ 4 3 f "x\\"y" "{- -}" * s\n#12ddBD " "\n
+boxwidth 3 orange orange ccllcgray fstep\nxy\n* x "a""\n" 23 2024 #\n2 filledsquare\ncycle\ny 20\n0 23 time x\n
+csv ytics - 12\n: 20 /\n7 // y 1 " \ntime ccllcgreen\t\r\nout\n
+ignore {- c "x" -} cycle $y 0 < ycol 4 // y 1 " \n"a\\\\" 255 1\nws* f "//" ( sarg2 // y 1 " \n"a\\\\" ) "--" cycle tab bs 100 point\npoint hist point rgb 12\n0 ylim 255 *\n
+s "" " pad "( sarg1 tf "sarg" ) * , // y 1 " \n* 10\n" z " "b c" 59 *\ny2 cycle 20 *\n
+Start\n3\t4\na,b\n5 6 *\nEnd*\n xlow * {- c "x" -} arrow 0\n/ 4 2024 1 - 2 / sarg1 6 20 font\n"é €" ycol *
+xticformat"hh:nn"\nyformat "yyy" RGB 12 12:30 0\n12 cycle xexp 1\t\r\n60 > 2024 $2 / != 3!= addytick2 7 ws
+s ".-" "*""C:\\\\d\\n"\n* skip 4 time y1\t\r\nignore $y 0 < ycol\n( sarg2\n"C:\\\\d\\n" ) fstep square nodash
+arrow 2 3 12 0 svg\n
+x\n3 top red separator "{- -}" ( sarg1 " z " xlabel2 sarg2 xstepwidth\n300
+yrect 7 0 / 4 - 2024 /\n6 // y 1 " \n#BAf692 lt 5\ncycle 12\n* rgb 0 12 0 cycle fo "{- -}" -----\nps y2 eps dash cycle\nccgray ccllcblue ccllcmaroon s "yyyy-mm-dd" "%Y" "C:\\\\d\\n"ignore // y 1 " \n* $y 0 x2ticlabels < f "a\\\\" "yyyy-mm-dd"\n"é €" y "yyyy-mm-dd" 7\n59 time\n
+ignore\n2 /
+ps eps ps arrow - 300 100 23 / 4 60 - 1 /\n8 rgb 99 0 0 lines postscript\neps\n
+labels "sarg" "C:\\\\d\\n"\ngreen ccgray\nblack y 300\n1\n"é €" s "a""C:\\\\d\\n" (sarg1 "" )\nfstep point point ignore cycle\n$y 0\n<300\n
+ccllcmaroon {- c "x" -} numrows 20 to ytics\n7 20 2024 - 3 / 6\n
+addytic2 60 font " z " fontSize\n2\nx2tics 20/ / 300\n2 255 yrect
+dashtype "." "- _" "."\nx2limit\n1 /\n2 to 0\n"a\\\\"\nlmargin 2024 xexp\n* $3 numcols {- c "x" -} 1\n
+hist line point hist 2 {- c "x" -} binsize 3 -\n2 / 2 {- c "x" -} x "\n"\n"a"12 "," filled fillsquare plus fcircle f "//" sarg3 ( sarg3" z " ) "\n" y1 cycle lw 255\n20 7 59 ycol ( sarg3 ) 7 2024 - 4\n
+: boxwidth\n12 * xtitle xhighlight 2 12 right
+ps eps xl2 2 xrange
+ignore\n"x\\"y" 0.1 >= arrow 23 / 4 59/ 6\n59 /3\n12 3 / 4
+line\ns\nsarg1 ( sarg3 "x\\"y" ) " pad "( {- c "x" -} cycle bs 1\n- 1 / 8 top +\ny "{- -}" fillcircle cycle\ny2\n
+g\n
+- 7 59 ccgreen addxtic\n"--"\n/ 2 dt // y 1 " \n".-"ccllcgray RGB 255 to 99 99\ny2tics\n300 255 59 arrow 7\n300\n2024 300
+linewidth 300 2
+ytics2 - 4 br\n255 ytics2 / 5\n
+xlimit 5 auto arrow\n7 300 59\t\r\nignore *\n3.14159 2 / // y 1 " \nps eps cycle plus series"{- -}" "a" cycle
+#aB5C6D 5 binsize isodate arrow - - - 2 / 6 0 59 100\nx2tics 255 / 3 , 2 / 5 - 7 / 6 ur ccgreen / cycle
+skip 12 y2\n1 ylabel2 300 cycle line cycle y 4 5 lw\n23 y2 ignore * $y< bs 23 - 1 /\t\r\n8
+eps $1 cycle circle\t\r\n# 3 c
+m cycle fsquare # 4 xtics 0 2 3 nomark filled ylim2 2 to *xticlabels"q" "q""q" #2397dA "q" "q" "q"cycle ycol sarg0 "{- -}" 10 cycle fstep cycle skip\n, 12 ccllcmaroon ccllcmaroon\n
+y1 note "\n" -\n255 separator 1 / 2 12\n
+#E60Cc1 y svg s\n12:30
+to sarg2 9999-06-20 0 #917102 / 6 #917102 highlighty 4 - 12 / 2 key
+x\n1\n*y2*xtics 0 1 5 ignore cycle\n"sarg"\n$1 and 1 "b c" / or $2 "\n" -sarg0 23 - >= <\nlw 100 xticlabels "q" "q" and "q" f ( sarg2 "C:\\\\d\\n" // y 1 " \n) // y 1 " \ns"a\\\\" ycol\t\r\n10 o\n
+sarg3 # start\n\nend \n
+bs - 60 /\n6 start*\nthe end x\nEnd*\n filledcircle filledsquare fillcircle f " z " "file.csv" "é €"\n"a\\\\" note "{- -}"60 10 /\nlw 1 20 0 60 black * ycol 7 5 60 23\n
+lw 2024 255 20\nbs 10 / line 5\nticsout x 20 * o filled\ncycle s "C:\\\\d\\n" "--" ( sarg1 "{- -}" ) ycol\n"*" 60 20\npoint hist line
+y1 {- c "x" -} y1 x2ticlabels\nycol\n1 cycle fillcircle nomarker xr2 line point s ( sarg2 "yyyy-mm-dd" ) (sarg3 "*" // y 1 " \n) ignore * $y\n0\n<f "C:\\\\d\\n"\n"sarg" cycle\nblack x2tics
+title ".-" xhighlight 1900-09-21 14:15 1900-04-10 19:23:37 xticformat " " l"a" "\n" orange nolegend ycol cycle
+point\n* "_^{x}" : "{- -}"\n"a\\\\" "_^{x}"\n
+ycol\n7\n- bs 1 -\n2\n/ 4 s "%Y" "out.png"" pad " eps cycle lw 12 - text ( sarg2 ""\n) 12\n2023-07-01 tab *
+ytics2 23/\n3 - 100 - 1 / 4 3 / 6 w ignore\n10.0\n3\n>
+x2l\naddytic2\n"" 2 xexp "é €"$2 $2\n$2 and\n>=\n$4 sarg1 and\n>\n
+ytics 2024 23 - 7 - 2 xticformat 2
+time ccgreen\nccmaroon\nccmaroon\norange s "a\\\\" "--"\n"x\\"y"\n( sarg3 *\n"file.csv" ) x"out.png" 12 "*"7 , * ycol 2024 300 " pad " "yyyy-mm-dd"
+linewidth 59 * 2 {- c "x" -} 1\n* filledsquare {- c "x" -} ps\neps\n
+s ( sarg1 x2ticlabels"//" ) (sarg1 "sarg"\n) (\nsarg2) lw 3 100 5 ycol\n2 3 "\n" 1 x 100 100 "out.png"\ndt\t\r\n* "." *\nccgray\nblue ccyellow line\nline
+"sarg"dashtype "." *\ndt "sarg" scatter ".-" 3 timeformat "d\\\\h 'x'"
+Start\na,b\n3\t4\nEnd\n cols 20\nxcol\n2024 series "é €"\ncycle "b c" ps\nbinwidth 20 annotation "" 12\n- 10\n
+xlabel ".-" histogram
+-\nx 3"é €"\n*: black ycol s 2"//" y2 cycle f\n"file.csv"
+square nomarker\nfillcircle ycol 59 *\n
+y cycle "_^{x}"ylabel2 *\npostscript to eps
+xexp* $1 bs\n5 * l\n"" o m cycle fcircle legendcols\n7\n
+annotation "yyyy-mm-dd"\n1 x
+--- * {- c "x" -} ccllcgreen time bs\n12/ 8 y 5 // y 1 " \n3 5 x " z "0 * line point point filledcircle // y 1 " \ncycle\nccblue ccllcblue // y 1 " \n*\n
+yrange 10 1.5 - 1 /\n4\nto * line xlabel "b c"
+y 100 {- c "x" -} sarg1 300 cycle filled\t\r\nnomarker fcircle plus xticlabels "q" "q" x2ticlabels "q" * xtics 0 1\n3 // y 1 " \nfstep * bs 255
+* 4 / -\nfont "\n" xhighlight - 60 -\n300 RGB\t\r\n255 0 0 // y 1 " \nStart\n\nthe end x\nEND*\n y2lim 255 * rgb 255\n255 99 command "," "b c"\n
+rectx 2 300 /5 rgb 1.5 12 0
+command "x\\"y" :
+s (\nsarg2 "*" )".-" sarg2\nsarg2 ccgreen ccllcyellow ccyellow\nccllcblue\nfilled\t\r\ncycle fstep *\nignore cycle $y 0 < y1 y2\ny2 y2 ycol\nxticlabels 20 3 * xtics 0 2 3 xticlabels "q" "q" "q" * // y 1 " \nf "file.csv" "%Y"\n"a\\\\"\n"sarg"\n
+START*\n# c\nEnd \n\nyrange 7\n7\n255 yrect 2 3
+linewidth // y 1 " \n12 l note\n( sarg2 "//" ) 7 - /2 300 xhighlight $1 10 - 59 / 3 ccgray\nxhighlight 2024 - 0 ccllcyellow\ncommand * " pad "\n
+l "b c"\n" " 0 RGB 99 12 maxrows 5 x2tics 2 : 1 - 1 time highlightx\n5 5 rgb\n0 255\n0
+arrow {- c "x" -} 3 10\n0 - 2 /- 6\n20 yrect\n1 - 2 / 8 255\nxexp * +\nannotation 100 9999-06-09 e "//"sw text "," 2 20 ylow 1900-06-26 19:34:28\naddxtick2 "%Y" // y 1 " \n- 300
+ccllcgreen black cycle/ycol 100\n1\n0 s\n"_^{x}" sarg1 cycle dash binsize *\n59\n
+"x\\"y"f\ncycle {- c "x" -} ycol "file.csv" sarg1 {- c "x" -} xformat x 59 4 s"yyyy-mm-dd"\n"a\\\\"solid solid xtics\n
+CSV top\nxstepwidth- 7 /\n3 xexp $3\n$y!=$4 >binsize\n2024 - 1\n/\n2 ycol solid 0 ( sarg3 "--")\n0\ncommand *\n"file.csv" "_^{x}"
+ccllcblue ytics -\n3 / 3 , ignore 5\n/ 5 above 1 / 4\n
+legendrows {- c "x" -} legendrows\n
+y1 cycle binwidth * - 10* 1.5 grid\n
+xmax\n59 / RGB 255 0 x2ticlabels cycle ps :\neps l "_^{x}" "\n"\n
+cmd "{- -}" "file.csv"\n) + font\t\r\n"," postscript eps\n
+m nomark\nx\n20 2 "a\\\\"\n" " ycol\n"%Y"\n*y1 y2 // y 1 " \ny2\ny1 f (\nsarg3"//" ) "--" "out.png" " pad " upperright solid dash dash solid line // y 1 " \ncycle {- c "x" -} postscript eps skip 59\t\r\n300 4\n59 tab\n*time
+lines "file.csv"\n"*"\n# 3 * , note " z " c 1970-08-01 23
+dpi x\n1\n"C:\\\\d\\n"\n59 linewidth cycle point hist ycol\n23\n59 time bottomright\n",""a\\\\" "%Y" // y 1 " \n*\nf ( sarg2\n"\n"\n) "C:\\\\d\\n"ccllcgray green
+yrect 2024 300 RGB 12 99 2024 rgb 0 0 12 postscript eps
+ycol 0 "//" 2024 * s // y 1 " \n" pad " ytics y2tics\n59 - 1 // y 1 " \n/ 8 5 y1 * ccblue {- c "x" -} ylim *\nignore *\n$y 0< lw 20\nline x\n12
+font "sarg"\nannotation e\n2024 , 2\n- 300"{- -}"\nne arrow\n3 // y 1 " \n- 10\n/ 4 60\n2024 note c - 1 2024-09-14\ne "C:\\\\d\\n"\n
+:+ xexp\nkeycols * $1\n
+blue ccllcgreen {- c "x" -} cycle s "a" " " point point *\ndash solid\nsquare y2range nomark cycle f sarg2 y "a\\\\" 20 x\n"a\\\\" 255 12 *x 5\n
+xhigh - 5 - separator "{- -}" (\nsarg1 "yyyy-mm-dd") "x\\"y" rm 8 {- c "x" -} / bottomright csv
+ycol 60 23 300\n* fstep point s line\n(bs -\n23 outtics\ns "%Y" ".-"\ntop
+bs 4 xticlabels {- c "x" -} "q""q" "q"\n"q"\ny 0 "%Y"line\narrow 2 7 /\n4\n- 5 -\n1 / 8 1 -\n2 / 6 x 2 // y 1 " \n( sarg1 "{- -}" )"out.png" * ignore * $y\n0 <lw 0 20 s ".-""x\\"y"\ncycle , * f " pad ""b c" xtics\n2\n0 3 ccllcyellow skip\n4 // y 1 " \n12 --- font "//" h 20 arrow 3 0 -\t\r\n2\n/ 2 {- c "x" -} 59 / 3 100 xticadd2 - 60 / 1
+s 12:30( sarg2"%Y" ) cycle ccyellow ccmaroon\nccllcgreen ccgreen y 5 "x\\"y" 100"a\\\\" solid dash\n# f ".-"\n"--" *lw {- c "x" -} 12 10 100\n1 keycols 59
+bottomright y2range {- c "x" -} 2024-03-29\n* dt {- c "x" -} "." ".-"\n* arrow\t\r\n10 / 3 0 1 x2range file "out.png" #\n4 "é €" ps eps\n# 4 // y 1 " \neps
+arrow - 2\t\r\n- 3\n/ 2 4 5 2024 line\n2024\n
+bs 2024 line *o*\nycol 1.5 20 20 "//" xticformat cycle x "%Y"\n*
+xl2 "file.csv"\ndt "." ".-"cycle\ntext\n"{- -}"\ns - - 0 / 6 n {- c "x" -} "."\n
+grid numcols yexp\n0.1 $1 *
+dash dash\ncycle ccmaroon lw // y 1 " \n5 20 {- c "x" -} * bs 255 - 1 / 8 {- c "x" -} sarg1 * fstep yr2 " " y2 y2* s " z "\n
+x\n
+xtics2 255\n, 5\n/ 8 legendrows\n5 eps note 3 // y 1 " \n59 /5 width sw"sarg"
+ignore\n$1 $3+ $3 "_^{x}" and and xtics2 and\n- - 23\n300\nlt 7\t\r\n1\n2 0 linethickness 59 100 10\n
+upperleft marker\n
+dash solid solid dash y\t\r\n12 sarg0*\nblue ccgreen\nccblue red f {- c "x" -} "yyyy-mm-dd"\ncycle , *\n
+fstep cycle xstepwidth 3\nyexp 3\n$3 < 2 10.0 / - 10.0 > xstepwidth\n60\n/ 5 xhighlight 5\n- 3 / 2\n1 - 3 / 59\n
+xtics 0 3/2\n3\nxticlabels\n"q"\n"q" cycle\nn xexp\n"--" " pad " >= 4\nor 2 $y- $1 <=<= f "C:\\\\d\\n" s" z " l\n"yyyy-mm-dd" ""\nccblue ccllcblue xlimit2*\n
+annotation 5 / 8 - 1 -\n2\n/ // y 1 " \n8\n"file.csv"bs 20\ntime\ns "b c"\n"C:\\\\d\\n" "--" cycle y1 cycle x cycle 7 ycol sarg0 o fstep point * lw 59 --- ccyellow #ec9a63 cycle y2\nm // y 1 " \n*\nto cycle\n
+ignore $3\n$3
+300 4 /\n6 5 / 4 0 ps eps nolegend x* nolegend
+xexp\n* 59 ymax ymax 1900-06-03 04:11 #b3cb84\ncommand " "\n
+yrange2 4 / 8 9999-04-04 ul "file.csv" ---\npoint f\n".-" bs 3 skip 60\n12 0 *\nlw\n10 {- c "x" -} 3\n5 // y 1 " \n* y 60 cycle
+y "--" ignore {- c "x" -} # * $y 0< // y 1 " \nlw 300\ncycle linethickness\n59 hist) (\nsarg2 "é €" )
+ignore 2\n$2\n!= $1 $y * <xexp {- c "x" -} xticformat $2 "%Y"\nupperright start\n# c\n5 6 *\n1 2\nEnd *\n y2 cycle (
+top filled # 4 yl2 ( sarg2\n",") hist cycle highlighty 1\n1970-05-14 08:14 yticadd2 1 "sarg" #fB95Ef rows 300\n----- f "sarg""," " pad " * s "C:\\\\d\\n"( sarg3 "yyyy-mm-dd" ) "--" * bs 255 time ps 60 (\nycol 0 // y 1 " \nskip 7 xticadd " "\t\r\n- 1 line point *
+nodash * dt "_^{x}" *".-"\narrow 12 /\n3\n59 - 3 /\t\r\n8 59 12:30 arrow 3 - 1\n/ 8 5 59 - 20 // y 1 " \nul
+xtics2 7 - "out.png" 2 / 4\n- 12 59\n
+f "," "C:\\\\d\\n"\n"C:\\\\d\\n" sarg1 ticsout {- c "x" -} start*\n1 2\n\n1 2\nEND\n *filledcircle ytics2 255 : // y 1 " \n- 4 - 60 grid {- c "x" -} - 3 / x\n4\nfont "out.png"arrow- x2lim 12 7\n- 2 /\t\r\n4 10 - 1 / 2 5
+note "{- -}"nw 3/ 4 lw 23 linethickness 5 * * * outticks arrow\n0 2024\n23\n1\n/ // y 1 " \n5 RGB {- c "x" -} 12 255 0*
+note e\n- 10 / 2\n0 // y 1 " \nne"_^{x}" c arrow 255 4\n5 - 2 / 4 20 - 2 / 2 o
+dpi dashed dashed
+#\n255 ,\n- 1 / 2 ccllcyellow dt "."\n"."o {- c "x" -} ycol 300" "\n
+#4AEC30 cycle ccgray whitespace\n
+annotation "\n" 100 / 5\n7 font # "\n" #A77780"x\\"y"\n
+xf "hh:mm" labels " " "%Y"\n"_^{x}" "yyyy-mm-dd" nomark cycle postscript eps\n
+xcol *cycle\n1 #\neps {- c "x" -} 0 255 csv
+xhighlight - 2\n/ 8 100 - 2/ 6 ccllcmaroon arrow 60 - 10 -\n2 / 4 2024 255 -\n1 // y 1 " \n/ 4 y2 yf\n"d\\\\h 'x'"\n
+nodash xhighlight 1 202-06-08 T18:15\nRGB 0 99 0 {- c "x" -} xlabel2 s\nrg1 m\nfillsquare * y2#ics\n- 4 : 0 / 8 : 23 // y 1 " \n#ff5180\n
+y 1 60\n 100\n1\nccgray ccllcblue // y 1 " \ny2 {- c "x" -} -1 lw 2024 cycle\nf\n( sarg3 "--" ) "--" "b c" cycle x2lim$it 2000-05-11 auto solid cycle
+arrow - 3 - 2 / 4 100 2 59 --- cmd "%Y" "b c" "a\\\\"font "é €" highlighty\n1970-06-14\n.14:09:10 2 - 2 / 2 #CDB4aE ytics2 20\n5 300 -\n2 / 8\nlabels"é €"\n"/file.csv" xmax 20 s cycle\ncycle "_^{x}" "file.csv"
+ycol 100 * line fstep y1 y2 bs 59 plus fillcircle ignore cycle $y 0< f"sarg" ""
+xhighlight\n100 -\n3 / 4 - 300 - 1 / {-/c "x" -} 4\n
+skip * ryb\n99 255 256 cycle numcols 255 xexp *12 $2< $1 //  1 " \n$3 > +\n
+xtic\n0\n3/2 3 ccllcgray ccblue s sarg1 "--"\nfstep point x 3 "file.1sv" 300*xticlabels "q" "q"\n"q" "q" y 255 cycle lw 2* f "out.png"cycle addxtic2 {- c "x" -} 2
+RGB 12 12 0 * start \nthe e1nd x\n\nEnd *\n legend\n
+postscri*t eps\n
+pos*sclipt eps nodash tab\n
+y 5 "\n" 20 2024\nignore * $y 0 <\nccgray circle nomark circle fsquare ignore cycle\n"*"\nf "b c" "--" "//" *\nbs 20 / 8
+x {- c "x" -} "file.csv"\n*ccblue * dash solid s "%Y" "sarg" ycol\n2 300 204 *
+linethickness cycle 12 2 * arow 60 255 0 - 1/ 6 255 x2tics - 7 - 2 / 2 - 300 - 2024 boxwidth\n1/ 5 commland "a" " " right\nfont\n"--"
+text c 300 - 7\n"{- -}" w whitespace xticlabels "," (\nsarg2 "//"\n) ( sarg2".-" ) fillsquareyrect 59\n- 2\n/4 - 7 rgb 0 12 255
+separator "a\\{\\" cyclexcycle "a"
+yrect - 2024 \r4 - 2/6 ccllcgray ccllcgray\n*com and "{- -}" "sarg"\nRGB 55\n0 0 ignore cycle 2\n
+ps eps xexp\n3.4151 $\nx<=\n
+lw 2024\n20 cycle red cycle yexp / - and\nyc\\l\n255 * s"{- -}" "\n" " z " cycle f "b c" "a\\\\"\n"a"\nskip1 20 100 59 yrect {- c "x" -} 5 / 8 59\n/ 6 rgb 12 12 99
+f "a\\\\"* lw 4 20\n* time skip 3 0 255 }23 l\n".file.csv" "é €"line hist fstep hist y "\n" 2( sarg2 "\n" )" z "\n
+(xticlabels "q" "q" "q" "q" "q"\n, *ccmaroon ccmaroon gre:en hist line lin0e\ns"out.png" "out.png""," cycle xtics\n0\t\r\n1/2 4 h 255/ 3 yrect 5 - 2\n/ 8 1900-10-15\n#E3cce8 y\n"b c" 255 ( sarg3 "C:\\\\d\\n" ) ignore cycle {- c "x" -} $y\n0 < filled fcircle o
+keycols 10 arrow 23# / 4 20\n/ 8 - 10 2
+yexp 23456789.123456789 filledcirle right\nRGB 12 0 12 * RGB 255 255 255 *
+boxwidth 60 out ics 3CSV
+y 0\n"file.csv" 4 * y2label\nsarg3 time f sarg2 cycl\n
+ycol 12 2024 1 bs 100 hist cycle\nbottomright yrect 2024 / 3\n- 60 ccgray x\n4 10 s (\nsarg2 ".-" )\n"_^{ x}" time dash\t\r\nsolidfc-rcle filledcircle --- ymax auto ws * key\nxhighlight 2024 300 -\n3\n/ 4 RGB 99 99 {- c "x" -} 255 ps eps\n
+l"salrg" "--" fsqu,are * labels "--" "\n" ignore $y marker cycle nomarker\n
+lw\n59 300\n0 f sarg1 "--"\t\r\n"file.csv"arrow - // y 1 " \n0 /8 23\n- 2\n/ 8 60 - 2 s (\ns\\rg2 " z " ) * ccllcmaroon red ccllcblue\ny 3\n2 4\n*\n
+charttitle ( sarg3w"," ) l ".-" "%Y" ignore 2 $2 2 * $4 \\_^{x}" !=\n>=/ // y 1 " \nx2label\n"--"
+dt {- c "x" -} ".-"arrow 12 7\n/ 5y(23 0 annotatin 23 / 5 2 / 4 "x\\"y"
+bs 7 dashtype cycle cycle "." xstep 23 filsquare\n
+lw\n60 *\ny 59 "\n" 10 4\nxtics 0 1\n2 text sarg2 // y 1 "( \n23 - 4 - 1 / {- c "x" -} 6 skip 2 cycle fstep * ignore * $y 0\n< xticlabe\ns "q" "q" "q"\ncycle\t\r\ns " " "out.png"\n""\n*\n
+yhighlight 2 100 RGB 255 255 0 marker circle *\nx {- c "x" -} "*"\ndt "- _" ".-"\nx2tics\n7 , 20\n1 - 2 /4 xstep 59 -\n1// 4\n
+ignore cycle $y 0 < xtics 0 1/2 5 f "{- -}" * line hist cycle\nxticlablls "q"\n"q" "q" "q" "q" "q"\n"q\n"q" "q" "q" "q"\nccllcgreen ccgray y "yyyy-mm-dd" * s " z " " " C:\\\\d\\n" *
+recty 2024 / 6\n20 ccyellow RGB 255\n12 99 font\n"sarg" Stat \nthe end x\n# c\nEnd\n note l "b c" 60\n197-01-01 02:47:40\n
+RGB\n12 99 99 * lt 60 xcol 12 "//""//" 3 ycol 12yf\n"%.2f" yrect - 20 - 3\n/ 8 {- c "x" -} 300 - 1 / 6#C88c1B\n
+ycol // y 1 " \n" pad " "//" ignore * $y 0\n< xt/cs 0 2 2 solid cycle xticlabels "q" "q" * ignore * - sarg1\n<\n* * skip\t\r\n5 20 ,\n* y2 y2 *\n
+recty 100 - 10/ 2 red\nstrt\r\na,b\r\n1 2\r\nEND\r\n ---\nnote // y 1 " \nr "{- -}" nw\n2000-06-16 T20:59 255 / 4#B727e6\n
+yrect 5 - x3\t\r\n1/\n2 1900-5-05
+xhighlight 100 2024\n08-04 // y 1 " \nT15:57\n#3acCFC addxtic 3\ntext " " {- c "x" -} 12 3
+lw 60 // y 1 " \n1 10\n59 tf "%.2f" y 23 * tab\n* fstxp hist cycle xhighlight\n255 // y 1 " \n0001-09-03\ny2 y1 y2 y2 o fsquare\nnomark fil/ed
+s "--" ignore cycle $y\n0 <bxs 7 / 6 f "C:\\\\d\\n" "a\\\\"cycle y\\ol 10 {- c "x" -} fstep point *tab *
+annotation 5 /\n2 60\n/ 4 ne // y 1 " \n"%Y" yexp * $$y eycols 4\ntext\n"a" 2024 - 3\t\r\n/ 6 12 igno\\re $2 x2tics 3 / 3 60 - 3 / 8 10 xrect 0 - 0 #cDeEC2\n
+f ".-" "file.csv" y "--" 3 s "a\\\\" " z " fstep point\n* y2 * x 5 cycle lw\n255 {- c "x" -} 59 , * xmax 23 igno)re cycle $y 0 <\n
+ignore cycle $y 0 < yexp $3 255 + f "" // y 1 " \n( sarg3 ",w {- c "x" -} ) "*" * lw 100 5 59 ws * skip 5 ycol 1 (sarg2 "file.csv" ) 3 cycle time point line hist\n
+yhighlight -\n60 / 6 /y y 1 " \n255 cols 2024\nf sarg1 // y 1 " \ncycle cycle "x\\"y"#\n2 ignore cycle 7 xrect 100 255 note sarg3 - 100\n1\nw
+xt ( sarg1 {- c "x" -} "out.png" ) ycol l2 # 4 2\n* cycle fillsquare
+timeformat "a\\\\" postscript\neps RGB 255\n12 0 * yhighlig ht\n7 2\n#EE43f3\nx 2 # 2"out.png" font "yyyy-mm-dd"
+lw 4\n2024  {- c "x" -} cycle {- c "x" -} histogram cycle bs * 0
+yrect {- c "x" -} 23\n/ 4 - 2#24 RGB 99 0 0rgb 99 99 12 start \r\n5 6 *\r\nend\r\n\n
+hist\nline\npoint point s y pad "$ "x\\"y"\n"a\\\\" "a" tim  dash solid * lw 100 10 * ycol 3 7 "--" 300 y2 y1 y2 y2\n
+ytics\n4 100 - 20 numcols 300 xtics2\n100 - 1 / 2 -\n1005 cycle circle*xlabel2 "file.csv"
+y\nsarg0 s "fil .csv"ws // y 1 " \n* ignore *\n$y 0\n< ccgray ccllcblue // y 1 " \n* y1 circle\n
+xtics {- c "x" -} - 12 , "2 - 3 / 4,\n- 5 filledsquare\ndash solid * // y 1 " \ntime x 4(sarg3 "b c" ) 3 cycle f\n"//"\t\r\ns " "\ncycle x2limit 7 4
+legedcols {7/ ccgray
+ur DATA*\n 6 *\n/nd
+y!2tics 255\n/ 2\n- 1 , 7 text 523 - 1 / 6\ns "yyyy-mm-dd" w
+solid dash ignore cycle\t\r\n$y 0\n<\nx 2024 cycle ,* filled plus skip 3 5 s "," " z " lw 23 12 * ycol 0 59 f ( sarg1\n"*" ) cycle\nrgb 1 255 255 // y 1 " \ncycle rrow 10 0 3 10 - 3 / 6\n
+x2limit\nauto 1 ps eps recty 2 23 RGB 25 0\n12 ----- y\n300 wkip 3 7 cycle f "out.png"* s {- c "x" -} "é €""//"\ntab *
+grid f\n"C:\\\\d\\n" ( sarg3 "x\\"y" ) "x\\"y" s " "sarg02\nsarg02 hist hist hist yhighlight 3 4 circlx fsquare nomark\n
+ps eps labels"b c" "%Y" / y 1 " \nignore $2 $3 $4> + command\n"%Y" "\n""a"
+xhigh 2024 l<ine xlim2 2024-0215 T12:39\n: - 3\n
+llinewidth 4 10 fo\n"b c" das/typ cycle* * x\n4\ncycle
+xformat\n"hh:mm"1\n
+ye-xp $2 addytic 1 whitespace arrow 23 255 23 2024 labels "," "//" barwidth - 20\n
+RGB 0 99 99\nlabTels"\n" ".-"
+series\n"file.csv"\ncycle gn(ore\n23 $2 < $y\n$y or !=\n\taddytick 300 "%Y" tab // y 1 " \nxlabel2 (sarg1 "sarg" ) dashtype ".-" "sarg" height 4 / // y 1 " \n5\n
+ycol\n* top yl\n" pad " highlightx\n255 1970-03-01rgb 99 99 0\n
+ignore ( s./wg1 "x\\"y"\n)\n
+rmargin 100 time nomark note {- c "x" -} sarg1\n- {- c "x" -} 1 - 2 {- c "x" -} / 6 7 - 3\n/ 2 --- arrow\n7\n100 - 1\n/2 60 -\n2 /2 60 ycol 7 1 20 cycle\nbs 12/ 2 y2 y1 lw 5923 xtics 0 1 3 xticlabels"q" "q" "q" "q"\n"q" "q"\n"q" cycle cmd"x\\"y""é €"\nfillcircle filledsquare green\nccllcmaroon
+br\nannotation\nnw "é €" / y 1 " \n5{\n20\n
+annotation-r "*" - 2024 59e -\n3\n/ // y 1 " \n2 xticformat "mmm"yy" right
+recty 23 1900-08-19 T12:55 #5fAA0As
+xtickadd\n"\n"\n23\ny😀min 5 y2ticla\tbels "yyyy-mm-dd" f " z " #"3 {- c "x" -} right
+ycol // y 1 " \n100"out.png"w f "%Y" " " // y 1 " \nblack ccllcblue\n* time filledsqure o ws *xpoint fstep
+x 100 "sarg" s "b c" sarg1 skip 60 23 300 cycle y "é €"\n\n / y 1 " \nsarg2"--" )
+nomarker\ncycle cgray cycle y\n5 ".-" 255\n1 s( sarg3 "b c" )\nsarg1\n* ignore\ncycle $y 0 < xtics 0 3/2 3 hist fstep cycle xticlabels "q" "q" "q" "q"\nf" " {- c "x" -} "a""a" (#sarg2 "," )lbs 4 skip 60 7 *\n
+keycol- 7\n
+fsquare circle rectx 9999-08-23 T08:08 4 - 2 /2\n#a498E5 poxnt hist x "C:\\\\d\\n" 5 time s "a\\\\" cycle i:nore cycle $y 0 < ccllcmaroon ccyellow lw 2\n4 xticadd\n" z " - 0\n
+line\ncycle xticlabels "q" "q" "q" y 0 f "\n"\nsol*d x 1 5 300 *\nxtics 0\n3/2 3\n
+xticformat"%H" // y 1 " \nylim - 60 to12\n- \r2 / 8 ul fo " pad "
+tim/e dt "- _"outticks ----- // y 1 " \npost😀script eps\n
+ignore\n* $y\n0 // y 1 " \n<\nccmaroon ccgray blue red\ns ( sarg1 "\n" // y 1 " \n) " pad " "a\\\\"\n(\nsarg1"_^{x}" )\nfillsquare\n* d\n4 x 3 3\n20 " "\ny 20\ncycl xticlabels\n"q" "q" "q" "q" xtics 0 3/2 {- c "x" -} 4 f "//" // y 1 " \n* cycle " z "\nskip 2 2 2024 4
+dt"- _" "- _" ignore *\n"file.csv" $x\n*\ny2lim\n224-01-2 T18:52 - 0\nbottomleft yrect\n12\n255 / 3 ccgray bs *10\n
+#f5fedC yexp "\n" dt "."\n".-" cmd\n"sarg" " €" // y 1 " \nxforat "%.2f"
+text\n2024/ 5 1 "\n" {- c "x" -} arrow 60 /\n5 0 / 6 300 - 60 - 1 / 8 {- c "x" -} outticks\naddxtick2 255\n"*" ymax 10\n/ 4
+f\n"*"\n"é €" " pad "y 2024\n","\n255 y1 y2 y1 lw 20 23 * skip 100 300 10 hist\nfstep fstep s\n"b c" // y 1 " \n"*" *\nx 4 7s "a" // y 1 " \ngreen ccllcmaroon ccllcgray\n
+y2lbel sarg1 top top #D6Bbf4 cycle\n
+skip 7 * y1 y2\ny1 ccllcgray ccllcgreen ccblue x sarg2 0 59 s sarg1 "é €" cycle hist 1ine cycle y 7 2024 *\n=
+DATA \n1 2\n\n1 2\nEND\n addytic "a" {- c "x" -} 4 xformat "hh:mm" ad1xtick 2l24\n- 2\n/6 "*" dt "." * f\n"file.csv" fo"_^{x}"
+y2 cycle ignore cycle $y\n0 < ycol\n20s4 // y 1 " \n20* x 10 23\n10 7 black ccblue ccllcblue ccgreen dash dash solid dash -- yf "%H" {- c "x" -} y2l "out.png" xcol * *\nytics\n5 : 7 10 {- c "x" -} command\n"//" "_^{x}"\n"b c" annotation "yyyy-mm-dd" n 10 - 7 - 3 / 8\n
+i gnore\ncy1le 0:4 or
+CSV * x2label "é €" RGB0 99 0 *note {- c "x" -} "a"n 20 60\nfontSize 1 lmargin 2024 /e 3 // y 1 " \nbs {- c "x" -} 60\n*
+y 59\n"," # 2 dash ps eps yrect\n2000-04-17 03:26:11 23#5191b0 arrow\n12- 10 {- c "x"-} 12 -\n2 / y 1 " \n/ 8\n2024 /\n3 barwidth * 7\n- 3 /\n6 xf " "\n
+lw\n0 255é
+xexp * "out.png"labels"{- -}" "x\\"y" dd tick - 4 "sarg" l ""\n"b c"\nyticformat "d\\\\h 'x'"\n
+x * xmax 3 / 2 arrow 2 20 2 -\n2 /\n8 1{00 - 3/ // " 1 " \n2
+comman<d * "sarg" "C:\\\\d\\n" xr 1 / 2 :  colordata
+yhighlight 4 5 y ( sarg2 "file.csv" ) " z " sarg2 0 lw 10 1 5 cycle\nskip 12 * solid solid dash dash ccllcblue red ccllcgreen\nblack\nwhitespace x 100 *\nfsquare\ncircle!\nfilledsquare\nfsquare\ns "yyyy-mm-dd" "a\\\\" "*"cycle\n
+arrow\n0 5 100\n/\n4 - 4 - 2 / 2 CSV * y2r\n5 : 20 - 2/ 6 text - 2024 -\n2/ s -\n0 - 1 / 2 "*"
+l\n"o-ut.png" "//"\nticsout x2label "//" bottomleft
+y2ticlaxels * *\nwout.png" * lmargin\n5 dashtype\ncycle ymax 59\n
+xim* *\ns
+ylab\\l\t\r\n( arg3"C:\\\\d\\n" )\\\n
+s sarg\\1 "yyyy-mm-dd" * time bs -\n20 / 5 dashed lw\n23 300 5 fstep point fstep y 300 4 "{- -}"
+series // y 1 " #"C:\\\\d\\n- * sarg0#2\n
+y1 y1 y "a" 100 f sarg1 "fyle.csv" ignore *\n$y 0\n< Start *\t\r\n\n3\t4\r\n1 2\r\nnd\r\n x 60 60 sarg2 s\n"yyyy-mm-dd"* dash\nsolid skip\n12 1 bs\n23
+Start \r\n\r\nEND\n\r\n rgb 99 255 12 cmd\\file.csv" "\n"
+command "x\\"y" "\n"nodash*\nnote 20 4 (sarg1 "a" // y 1 " \n) {- c "x" -} marker filed --- note - 10 - 2 / 8 -\n3 w // y 1 " \n"{- -}" rows 255 text "" nw - 300\n- 1 /8 - 100 {- c "x" -} font"{- -}" ccblue lm 12
+plus circle cycle lw 2* y "*" 60 " pad " *fstep fstep\nfstep point {- c "x" -} f "yyy,y-mm-dd" * {- c "x" -} ccllcyellow red ccgray ccllcgray dash dash dash solid\n
+cyg1ray\n
+sepaator\ncycle RGy 0 99 0 * highlighty 60 12 rgb 99 99 // y 1 " \n99\ncmd "C:\\\\d\\n" "sarg"\n"C:\\\\d\\n" l" 1pad " "//"\n
+s "é €" "a\\\\"\n( sarg2 "file.csv" ) fillsquare\no circle time y 5 255 cycle skip\n59 100\n20\ndash\nsolid cycle bs - 3 red ccllcgray ccmaroon ign\\re\n*$y\n0 <\n
+f "\n" Start\r\n# c\r\n\r\n\r\n*END\r\n\n2
+yexp "--" noe n {- c "x" -} 10\n-\n2 / 6 12 "%Y"\n#8d6DF\t\r\nyf "c:nn am/pm"
+text\n5 // y 1 " \n- 3 /\n2T 0 / 0\n"é €" // y 1 " \nlegendcols 2 ylim2 1970-05-25 : 0 - 1\n/6 maxcols 60 ccblue\n
+ws * {/ c "x" -} y 5 4 // y 1 " \nccllcgray\nccllcblue\nlw 4 4 12 poi>nt point\nnomark nomarkersolid cycle\n
+Start*\r\n# c\r\n5 6 *\r\n5 6 *\r"\nend\r\n key legend ccblue w\n- 0 yr 9999-09-31\nT0:47:02 to 2024-11-26
+rectx 300 -\n0 ccllcblue ylow 1900-02-21 yexp 3.14159 3.14159\n23\n>= $3 2\n!= > > fsquare ccllcblue\nright // y 1 " \noutti\rcks
+y2l "%"
+line\nhist\nline line ignore cycle $y 0 < skip 59 59 4 10 bs\n255\t\r\nycol 255 60 10 4 {- c "x" -} orang* ccgr1en orange ccllcmaroon filledsquare\nfillcircle fcircle nomarker ----- // y 1 " \ns\n"C:\\\\d\\n" , * point point cycle time ycol ( ,sarg2 "b c" // y 1 " \n) {- c "x" -} bs 20 / 8 y2 y2 cycle circle *
+y 10 lw 20 y sarg1 "f\nle.csv" fcircle y2 x 59 1 *\nignore *\n$y 0 <\n
+fontSize 10 ymax -l
+cmd "/:\\\\d\\n" " "csv\n* recty 12 / 4 9999-05-26 o tf"hh:mm\n" scatte"r text 255 /\n5\n4 "C:\\\\d\\n"
+boxwidth 0 * RGB 99 99 255\nyhighligh 10\n/ 2 5#dC10F6 DATA*\r\nthe end x\r\n5 6 *\r\nend\r\n RGB 255\t\r\n12 // y 1 " \n12 cyle\n
+ymax * // y 1 " \ntab f\\\n"//x !fstep bs - 4 *\n
+fo "file.csv" annotation {- c "x" -} -\n0 300 - 1 /4 nw ( sarg3 "\n"\n)\nseparator *\ncycle "a\n
+skip 7 59 59\t\r\n2 // y 1 " \nycol 0 sarg1 255 cycle ccgray ccllcgray ccllcmaroon ccgreen xl2 "x\\"y"fsarg02 " sarg1\n( sarg2 " z " ) s( sarg2\t\r\n"C:\\\\d\\n" ) ( sarg3 "C:\\\\d\\n"\n) " pad " // y 1 " \n"*" yrect - 10 - 2024/ 8 {- c "x" -} orange fillcircle filled o filledsquare line\nfstep fstep point x " z "cycle lw 1\n20\n10 255
+f\n".-"" z " "," y2tics\n- // y 1 " \n3 : 3 : 100\n/ 3 boxwidth *\n12 - 3 / 2 solid dash dash ignore\ncycle $y 0\n<\nycol 6/0 ","*tab * fcircle cycle hist * red ccllcgray ccllcyell-w s // y 1 " \n"a\\\\" "C:\\\\d\\n"\t\r\n( sarg2"sarg" )\n
+dayh ignore "sarg"fo{nt"C:\\\\d\\#n"xmin *\n
+x2l "_^{x" keyrows 20 s "," #E4l31E3 cycle nodash\n

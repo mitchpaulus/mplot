@@ -1,0 +1,13 @@
+{- The line crosses the range without a point in it, and the y axis follows what shows. -}
+w 4 h 3
+ct "Part of a line"
+time isodate
+x 1 y 2
+line
+xr 2024-01-10 2024-01-20
+xticadd 1705276800 "today"
+start
+2024-01-01,100
+2024-02-01,140
+2024-03-01,120
+end

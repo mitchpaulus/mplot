@@ -1,0 +1,8 @@
+ct "Three columns above"
+f "data/waves.txt"*
+x 1* y 2 3 4 5 2 3
+line* dashed solid cycle
+red green blue cycle
+s "one" "two" "a longer name" "four" "five" "six"
+legendcols 3
+top

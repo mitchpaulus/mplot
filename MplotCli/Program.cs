@@ -1,4 +1,6 @@
 using System.Diagnostics;
+using System.Diagnostics.CodeAnalysis;
+using System.Globalization;
 using System.Runtime.InteropServices;
 using System.Text;
 using Antlr4.Runtime;
@@ -33,6 +35,12 @@ internal static class Program
         bool printHeaders = false;
         List<string> stringArgs = new();
 
+        // Overrides for what the script sets. They apply to every plot in the file.
+        string? fontName = null;
+        int? fontSize = null;
+        OutputTerminal? outputType = null;
+        int? dpi = null;
+
         while (i < args.Length)
         {
             switch (args[i])
@@ -66,6 +74,37 @@ internal static class Program
 
                     i++;
                     stringArgs.Add(args[i]);
+                    break;
+                case "--font-name":
+                    if (!TryOptionValue(args, ref i, out string? fontNameArg)) return 1;
+                    fontName = fontNameArg;
+                    break;
+                case "--font-size":
+                    if (!TryPositiveInt(args, ref i, out int fontSizeArg)) return 1;
+                    fontSize = fontSizeArg;
+                    break;
+                case "--dpi":
+                    if (!TryPositiveInt(args, ref i, out int dpiArg)) return 1;
+                    dpi = dpiArg;
+                    break;
+                case "--output-type":
+                    if (!TryOptionValue(args, ref i, out string? outputTypeArg)) return 1;
+                    switch (outputTypeArg.ToLowerInvariant())
+                    {
+                        case "png":
+                            outputType = OutputTerminal.Png;
+                            break;
+                        case "svg":
+                            outputType = OutputTerminal.Svg;
+                            break;
+                        case "eps":
+                            outputType = OutputTerminal.PostscriptEps;
+                            break;
+                        default:
+                            Console.Error.WriteLine($"Unknown output type '{outputTypeArg}'. Expected png, svg, or eps.");
+                            return 1;
+                    }
+
                     break;
                 default:
                     files.Add(args[i]);
@@ -153,6 +192,23 @@ internal static class Program
             {
                 walker.Walk(listener, plot);
 
+                if (fontName is not null) listener.FontName = fontName;
+                if (fontSize is not null) listener.FontSize = fontSize.Value;
+                if (dpi is not null) listener.PlotDpi = dpi.Value;
+                if (outputType is not null)
+                {
+                    listener.Terminal = outputType.Value;
+
+                    // The script's output file is still used as written, so say when it no longer matches.
+                    string extension = Extension(outputType.Value);
+                    if (!string.IsNullOrWhiteSpace(listener.OutputFile) &&
+                        !listener.OutputFile.Trim().EndsWith(extension, StringComparison.OrdinalIgnoreCase))
+                    {
+                        listener.Warnings.Add(
+                            $"Warning: --output-type {extension[1..]} is writing to '{listener.OutputFile}', which does not have a {extension} extension.");
+                    }
+                }
+
                 foreach (var warning in listener.Warnings)
                 {
                     Console.Error.WriteLine(warning);
@@ -203,12 +259,7 @@ internal static class Program
                                 return 1;
                             }
 
-                            string extension = listener.Terminal switch
-                            {
-                                OutputTerminal.Svg => ".svg",
-                                OutputTerminal.PostscriptEps => ".eps",
-                                _ => ".png",
-                            };
+                            string extension = Extension(listener.Terminal);
 
                             if (fileInfo.AsValue.Name.EndsWith(".mplot", StringComparison.OrdinalIgnoreCase))
                             {
@@ -327,11 +378,44 @@ internal static class Program
         return 0;
     }
 
+    private static string Extension(OutputTerminal terminal) => terminal switch
+    {
+        OutputTerminal.Svg => ".svg",
+        OutputTerminal.PostscriptEps => ".eps",
+        _ => ".png",
+    };
+
+    // Reads the value following the option at args[i], and leaves i on that value.
+    private static bool TryOptionValue(string[] args, ref int i, [NotNullWhen(true)] out string? value)
+    {
+        if (args.Length <= i + 1)
+        {
+            Console.Error.WriteLine($"No value provided after {args[i]}");
+            value = null;
+            return false;
+        }
+
+        i++;
+        value = args[i];
+        return true;
+    }
+
+    private static bool TryPositiveInt(string[] args, ref int i, out int value)
+    {
+        value = 0;
+        string option = args[i];
+        if (!TryOptionValue(args, ref i, out string? text)) return false;
+        if (int.TryParse(text, NumberStyles.None, CultureInfo.InvariantCulture, out value) && value > 0) return true;
+
+        Console.Error.WriteLine($"{option} expects a whole number greater than zero, but got '{text}'.");
+        return false;
+    }
+
     private static void PrintHelp()
     {
         Console.Write("mplot - plotting DSL\n\n");
         Console.Write("USAGE:\n");
-        Console.Write("mplot [-g] [-s STRING]* FILE\n");
+        Console.Write("mplot [-c | -g] [-s STRING]* [OVERRIDES] FILE\n");
         Console.Write("mplot -d FILE\n");
         Console.Write("mplot -h | --help\n");
         Console.Write("mplot --headers FILE\n");
@@ -344,6 +428,13 @@ internal static class Program
         Console.Write(" -d        Print dependencies\n");
         Console.Write(" -g        Write directly to gnuplot file of same name.\n");
         Console.Write(" -s STRING Add a string argument (used as sargXX in code)\n");
+        Console.Write('\n');
+        Console.Write("OVERRIDES\n");
+        Console.Write("These win over what the file sets, for every plot in the file.\n");
+        Console.Write(" --dpi INT          Dots per inch of png and svg output (as 'dpi', default 384). No effect on eps.\n");
+        Console.Write(" --font-name NAME   Font name (as 'font')\n");
+        Console.Write(" --font-size INT    Font size in points (as 'fs')\n");
+        Console.Write(" --output-type TYPE png, svg, or eps. A file named by 'out' is used as written.\n");
         Console.Write('\n');
         Console.Write("COMMANDS\n");
         Console.Write(" keywords  Print every keyword as KIND<tab>KEYWORD, for editor syntax files.\n");

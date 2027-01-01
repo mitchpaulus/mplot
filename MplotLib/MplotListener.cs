@@ -65,8 +65,23 @@ public class MplotListener : MplotBaseListener
     public string? Title { get; set; }
 
     public int DefaultDpi = 96;
-    public readonly int PlotDpi; // 96 * 4 = 384
     public int TextDpi = 96;
+
+    private int? _plotDpi;
+
+    // Pixels per inch of the png and svg output. Four times DefaultDpi (384) until 'dpi' or --dpi sets it.
+    public int PlotDpi
+    {
+        get => _plotDpi ?? DefaultDpi * 4;
+        set
+        {
+            if (value <= 0) throw new Exception("dpi must be greater than zero.");
+            _plotDpi = value;
+        }
+    }
+
+    // Line widths are written in pixels sized for this dpi, so other dpi values scale them in the terminal.
+    private const int LineWidthDpi = 384;
 
     public SpecifiedBool Legend = SpecifiedBool.Unset;
 
@@ -287,7 +302,6 @@ public class MplotListener : MplotBaseListener
     {
         _stringArgs = stringArgs;
         _fileInfo = fileInfo;
-        PlotDpi = DefaultDpi * 4;
         OutputFile = null;
         FilePathArray = new(new FileSource("data.tsv", _fileInfo), MplotArrayMode.Repeat, "File path");
     }
@@ -961,6 +975,11 @@ public class MplotListener : MplotBaseListener
         FontSize = int.Parse(context.INT().GetText());
     }
 
+    public override void EnterDpi(MplotParser.DpiContext context)
+    {
+        PlotDpi = int.Parse(context.INT().GetText());
+    }
+
     private void AddTextLabel(MplotParser.ArgStringContext context, RangeSpec x, RangeSpec y, string? anchor)
     {
         string labelText = context.ToMPlotString().GetString(_stringArgs);
@@ -1070,6 +1089,11 @@ public class MplotListener : MplotBaseListener
     private const string DefaultY2LabelRightMargin = "9";
     private const string DefaultY2LabelOffset = "-1";
 
+    private static string Scale(int numerator, int denominator) =>
+        numerator % denominator == 0
+            ? (numerator / denominator).ToString()
+            : ((double)numerator / denominator).ToString("f3", System.Globalization.CultureInfo.InvariantCulture);
+
     public string WriteGnuplot()
     {
         List<string> lines = new();
@@ -1079,7 +1103,9 @@ public class MplotListener : MplotBaseListener
         int widthPixels = (Width * PlotDpi).Round();
         int heightPixels = (Height * PlotDpi).Round();
 
-        string fontScale = PlotDpi % TextDpi == 0 ? (PlotDpi / TextDpi).ToString() : ((double)PlotDpi / TextDpi).ToString("f3");
+        string fontScale = Scale(PlotDpi, TextDpi);
+        // Keeps strokes the same physical width at any dpi. Left off at the default dpi, where the scale is 1.
+        string lineWidth = PlotDpi == LineWidthDpi ? "" : $" linewidth {Scale(PlotDpi, LineWidthDpi)}";
 
         string fontName = FontName ?? "";
         string fontSpec = $"{fontName},{FontSize}".ToGnuPlotString();
@@ -1087,9 +1113,9 @@ public class MplotListener : MplotBaseListener
         lines.Add(Terminal switch
         {
             // The svg terminal does not support the pointscale option.
-            OutputTerminal.Svg => $"set terminal svg size {widthPixels},{heightPixels} font {fontSpec} fontscale {fontScale}",
+            OutputTerminal.Svg => $"set terminal svg size {widthPixels},{heightPixels} font {fontSpec} fontscale {fontScale}{lineWidth}",
             OutputTerminal.PostscriptEps => PostscriptEpsTerminal(fontSpec),
-            _ => $"set terminal pngcairo size {widthPixels},{heightPixels} font {fontSpec} fontscale {fontScale} pointscale {fontScale}",
+            _ => $"set terminal pngcairo size {widthPixels},{heightPixels} font {fontSpec} fontscale {fontScale} pointscale {fontScale}{lineWidth}",
         });
 
         if (_lmargin.IsValue(out var rational)) lines.Add($"set lmargin {rational.ToDecimalString()}");

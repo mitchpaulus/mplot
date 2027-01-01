@@ -67,7 +67,7 @@ internal static class MplotDocs
         new("output", ["out", "output"], "out \"<file>\"", "Output file name."),
         new("font", ["font", "fo"], "font \"<name>\"", "Font family."),
         new("fontSize", ["fs", "fontSize"], "fs <points>", "Font size in points. Default 10."),
-        new("dpi", ["dpi", "d"], "dpi <dpi>", "Output resolution in dots per inch."),
+        new("dpi", ["dpi", "d"], "dpi <dpi>", "Resolution of PNG and SVG output in dots per inch. Default 384. No effect on EPS."),
         new("svg", ["svg"], "svg", "Use the SVG terminal instead of PNG. With `-c`, writes a `.svg` file."),
         new("postscript", ["postscript", "ps"], "postscript eps", "Use the PostScript terminal in EPS mode instead of PNG. With `-c`, writes a `.eps` file."),
 

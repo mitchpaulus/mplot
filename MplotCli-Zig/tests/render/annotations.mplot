@@ -1,0 +1,24 @@
+ct "Annotations"
+start
+0 0
+10 10
+end
+line ccgray
+text "c" 5 5 c
+text "n" 5 9 n
+note "s" 5 1 s
+annotation 1 5 "w" w
+text e "e" 9 5
+text "ne" ne 9 9
+text "nw" 1 9 nw
+text "se" 9 1 se
+text "sw" 1 1 sw
+text "left" 2 7 l
+text "right" 8 3 r
+arrow 3 6 4-1/2 5
+arrow 7 4 5-1/2 5
+arrow 2 2 2 4
+xhighlight 3 4
+rectx 6 7 rgb 200 230 255
+yhighlight 2 3 #e0ffe0
+yrect 8 8-1/2 orange

@@ -1,0 +1,13 @@
+ct "Four axes"
+f "data/waves.txt"*
+x 1* y 2 5
+y1#1 y2
+line* red blue
+xl "Time (s)" x2label "Time (min)"
+yl "Left" y2label "Right"
+xr 0 10 x2r 0 1/6
+x2tics 0 1/60 1/6
+yr -1-1/5 1-1/5 y2range -1 1
+xtickadd2 "start" 0 yticadd2 3/5 "limit"
+y2tics -1 1/2 1
+nolegend

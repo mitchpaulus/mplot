@@ -1,0 +1,6 @@
+ct "Data from programs"
+cmd "awk" "BEGIN { for (i = 0; i < 4000; i++) print i, sin(i / 300) + sin(i * i) / 3 }"
+command "printf" "0 2\n2000 -2\n4000 2\n"
+line* lw 1 8
+ccblue black
+s "dense" "sparse"

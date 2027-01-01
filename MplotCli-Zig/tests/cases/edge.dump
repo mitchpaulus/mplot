@@ -1,0 +1,2081 @@
+== g
+plot
+ticsout=false grid=true time=false
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text "a" 1 2 s "name"
+plot
+text="a" 1/1 2/1 ~
+names=set normal "name"
+series=1
+ 1 2 "name" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== text "a" 1 2 w 6
+plot
+text="a" 1/1 2/1 ~
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text "a" 1 2 w -6
+plot
+text="a" 1/1 2/1 ~
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text "a" 1 2 l "x" "y"
+plot
+x.label="x"
+y.label="y"
+text="a" 1/1 2/1 ~
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text "a" 1 2 l
+plot
+text="a" 1/1 2/1 w
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text "a" 1 2 s
+plot
+text="a" 1/1 2/1 s
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text "a" 1 2 s * o
+plot
+text="a" 1/1 2/1 s
+markers=set repeat circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	1	*
+== text "a" 1 2 s * red
+plot
+text="a" 1/1 2/1 ~
+names=set repeat
+colors=set normal #ff0000
+series=error
+! Series name: there is a '*' or 'cycle', but no value before it.
+== text "a" 1 2 s * * o
+plot
+text="a" 1/1 2/1 ~
+names=set repeat
+markers=set normal circle
+series=error
+! Series name: there is a '*' or 'cycle', but no value before it.
+== text "a" 1 2 s cycle cycle o
+plot
+text="a" 1/1 2/1 ~
+names=set cycle
+markers=set normal circle
+series=error
+! Series name: there is a '*' or 'cycle', but no value before it.
+== text "a" 1 2 w * o
+plot
+text="a" 1/1 2/1 w
+markers=set repeat circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	1	*
+== text "a" 1 2 series "b"
+plot
+text="a" 1/1 2/1 ~
+names=set normal "b"
+series=1
+ 1 2 "b" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== text "a" 1 2 width 5
+plot
+size=5/1 4/1 dpi=384 fontsize=10 type=png
+text="a" 1/1 2/1 ~
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text n 1 2 "a"
+plot
+text="a" 1/1 2/1 n
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text 1 2 n "a"
+plot
+text="a" 1/1 2/1 n
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text 1 2 "a" n
+plot
+text="a" 1/1 2/1 n
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text 1 2 s "a" s "b"
+plot
+text="a" 1/1 2/1 s
+names=set normal "b"
+series=1
+ 1 2 "b" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== text n "a" n 1 2 n
+setting-error
+! 1:0-18: a text label can have only one anchor
+== text n 1 2 "a" e
+setting-error
+! 1:0-16: a text label can have only one anchor
+== text "a" "b" 1 2
+syntax-error
+! 1:9-12: expected a number or date, but found a string
+== text 1 2 3 "a"
+syntax-error
+! 1:9-10: expected a string, but found '3'
+== text 1 -1/2 3 "a"
+plot
+text="a" 3/2 3/1 ~
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text 1 -1/2 "a"
+plot
+text="a" 1/1 -1/2 ~
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text 2024-01-01 5 "a"
+plot
+text="a" @1704067200 5/1 ~
+warning="Warning: a text has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text 2024-01-01T12:30 5-1/2 (sarg1 "q") se
+plot
+text="arg one" @1704112200 11/2 se
+warning="Warning: a text has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== text 2024-01-01 12:30 5 sarg2 sw
+plot
+text=" padded " @1704112200 5/1 sw
+warning="Warning: a text has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xhighlight 1 2 red *
+plot
+highlight=x 1/1 2/1 #d3d3d3
+colors=set repeat #ff0000
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line color	1	*
+== xhighlight 1 2 red * o
+plot
+highlight=x 1/1 2/1 #ff0000
+markers=set repeat circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	1	*
+== xhighlight 1 2 red cycle red
+plot
+highlight=x 1/1 2/1 #d3d3d3
+colors=set cycle #ff0000 #ff0000
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line color	2	cycle
+== xhighlight 1 2 red red
+plot
+highlight=x 1/1 2/1 #ff0000
+colors=set normal #ff0000
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #ff0000 1 scatter auto ~ solid left
+== xhighlight 1 2 #ff0000 *
+plot
+highlight=x 1/1 2/1 #d3d3d3
+colors=set repeat #ff0000
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line color	1	*
+== xhighlight 1 2 rgb 1 2 3 *
+plot
+highlight=x 1/1 2/1 #d3d3d3
+colors=set repeat #010203
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line color	1	*
+== xhighlight 1 2 rgb 1 2 3 * o * red
+plot
+highlight=x 1/1 2/1 #010203
+markers=set repeat circle
+colors=set normal #ff0000
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #ff0000 1 scatter auto ~ solid left
+== xhighlight 1 2 rgb 1 2 300
+setting-error
+! 1:23-26: color values go from 0 to 255
+== yhighlight 1-1/2 -2-1/2 ccblue
+plot
+highlight=y 3/2 -5/2 #004987
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== yhighlight 1 -1/2 g
+plot
+ticsout=false grid=true time=false
+highlight=y 1/1 -1/2 #d3d3d3
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== yhighlight 1-1/2 g
+plot
+ticsout=false grid=true time=false
+highlight=y 1/1 -1/2 #d3d3d3
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== arrow 1 -1/2 3 4
+plot
+arrow=1/1 -1/2 3/1 4/1 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== arrow 1-1/2 3 4 5
+plot
+arrow=3/2 3/1 4/1 5/1 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== arrow 1-1/2 3 4
+plot
+arrow=1/1 -1/2 3/1 4/1 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== arrow 1-1/2-1/2 3 4 5
+syntax-error
+! 1:20-21: did not expect '5' here
+== arrow 1-1/2-1/2 3 4
+plot
+arrow=3/2 -1/2 3/1 4/1 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== arrow 1/2-1/2-3-4
+plot
+arrow=1/2 -1/2 -3/1 -4/1 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== arrow 1/2-1/2-3/4-4
+plot
+arrow=1/2 -1/2 -3/4 -4/1 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xtics 1-1/2 3
+plot
+x.tics=1/1 -1/2 3/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xtics 0 1-1/2 3
+plot
+x.tics=0/1 3/2 3/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xtics 0,1:10
+plot
+x.tics=0/1 1/1 10/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xtics 0 , 1 10 , red
+plot
+x.tics=0/1 1/1 10/1
+colors=set normal #ff0000
+separators=set normal comma
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #ff0000 1 scatter comma ~ solid left
+== xtics 0 1 10 , *
+plot
+x.tics=0/1 1/1 10/1
+separators=set repeat comma
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Separator	1	*
+== xtics 0 1 10 ,, *
+plot
+x.tics=0/1 1/1 10/1
+separators=set repeat comma comma
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Separator	2	*
+== xr 1-1/2
+plot
+x.range=1/1 -1/2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr 1 - 1/2
+plot
+x.range=1/1 -1/2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr 1--1/2
+syntax-error
+! 1:5-6: expected a number, date, '*' or 'auto', but found '-'
+== xr 1-1/2-1/2
+plot
+x.range=3/2 -1/2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr 0:100
+plot
+x.range=0/1 100/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr 10:20
+syntax-error
+! 1:3-8: expected a number, date, '*' or 'auto', but '10:20' is a time of day. To separate two numbers, use 'to' or put spaces around the ':'
+== xr 10 : 20
+plot
+x.range=10/1 20/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr 10:200
+syntax-error
+! 1:3-8: expected a number, date, '*' or 'auto', but '10:20' is a time of day. To separate two numbers, use 'to' or put spaces around the ':'
+== xr 0 to 5
+plot
+x.range=0/1 5/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr 0 to to 5
+syntax-error
+! 1:8-10: expected a number, date, '*' or 'auto', but found 'to'
+== xr * auto
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr **
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr *:*
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr 2024-01-01 2024-02-30
+setting-error
+! 1:14-24: '2024-02-30' is not a date that exists
+== xr 2024-01-01 10:20 *
+plot
+x.range=@1704104400 *
+warning="Warning: the x range has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xr 2024-01-01T10:20:59 2024-02-29T23:59
+plot
+x.range=@1704104459 @1709251140
+warning="Warning: the x range has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xmin 0000-01-01
+setting-error
+! 1:5-15: '0000-01-01' is not a date that exists
+== xmin 9999-12-31
+plot
+x.range=@253402214400 *
+warning="Warning: the x range has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xmin 0001-01-01
+plot
+x.range=@-62135596800 *
+warning="Warning: the x range has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xmin 2024-00-10
+setting-error
+! 1:5-15: '2024-00-10' is not a date that exists
+== xmin 2024-01-00
+setting-error
+! 1:5-15: '2024-01-00' is not a date that exists
+== xmin 2023-02-29
+setting-error
+! 1:5-15: '2023-02-29' is not a date that exists
+== xmin 1900-02-29
+setting-error
+! 1:5-15: '1900-02-29' is not a date that exists
+== xmin 2000-02-29T00:00:01
+plot
+x.range=@951782401 *
+warning="Warning: the x range has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== o * o *
+plot
+markers=set repeat circle circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	2	*
+== o * * o
+plot
+markers=set repeat circle circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	2	*
+== o * * * o
+syntax-error
+! 1:6-7: expected a marker type, but found '*'
+== o * * red
+syntax-error
+! 1:6-9: expected a marker type, but found 'red'
+== * o
+plot
+markers=set repeat circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	1	*
+== cycle o
+plot
+markers=set cycle circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	1	cycle
+== * cycle o
+syntax-error
+! 1:2-7: expected a marker type, but found 'cycle'
+== m * o cycle
+plot
+markers=set repeat circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	1	*
+== m cycle o *
+plot
+markers=set repeat circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Marker	1	*
+== m
+syntax-error
+! 1:1-1: expected a marker type, but the script ends here
+== m red
+syntax-error
+! 1:2-5: expected a marker type, but found 'red'
+== o#0 *
+plot
+markers=default repeat circle
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== o#0 * line
+plot
+markers=default normal none
+styles=set normal line
+series=1
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+== o#0 cycle line square
+plot
+markers=set normal square
+styles=set normal line
+series=1
+ 1 2 "Series" file:"data.tsv" square 0 #000000 1 line auto ~ solid left
+== line
+plot
+markers=default normal none
+styles=set normal line
+series=1
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+== line o
+plot
+markers=set normal circle
+styles=set normal line
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 line auto ~ solid left
+== o line
+plot
+markers=set normal circle
+styles=set normal line
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 line auto ~ solid left
+== line#0
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== line#3
+plot
+markers=default normal none
+styles=set normal line line line
+series=3
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+== line * y 2 3
+plot
+ycols=set normal 2 3
+markers=default normal none
+styles=set repeat line
+series=2
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+ 1 3 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+== line cycle o
+plot
+markers=set normal circle
+styles=set cycle line
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 line auto ~ solid left
+== line o line
+plot
+markers=set normal circle
+styles=set normal line line
+series=error
+! All series array lengths must be equal. Found:
+! Marker	1
+! Series style	2
+== y 2 3 line#2
+plot
+ycols=set normal 2 3
+markers=default normal none
+styles=set normal line line
+series=2
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+ 1 3 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+== f "a" * * o
+plot
+sources=set repeat file:"a"
+markers=set normal circle
+series=1
+ 1 2 "Series" file:"a" circle 0 #000000 1 scatter auto ~ solid left
+== f "a" *
+plot
+sources=set repeat file:"a"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	1	*
+== f *
+plot
+sources=set repeat
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	0	*
+== f cycle
+plot
+sources=set repeat
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	0	*
+== f "a" "b" cycle
+plot
+sources=set repeat file:"a" file:"b"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	2	*
+== f "a"#3
+plot
+sources=set repeat file:"a" file:"a" file:"a"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	3	*
+== f "a" # 2 "b"
+plot
+sources=set repeat file:"a" file:"a" file:"b"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	3	*
+== f "a"#0
+plot
+sources=set repeat
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	0	*
+== s "a"#0
+plot
+names=set normal
+series=0
+== s "a"#0 y 2
+plot
+names=set normal
+ycols=set normal 2
+series=error
+! All series array lengths must be equal. Found:
+! Y col specifier	1
+! Series name	0
+== s "a"#0 f "x"
+plot
+names=set normal
+sources=set repeat file:"x"
+series=0
+== s " a\\t " "\\\\" "\\""
+plot
+names=set normal "a\\t" "\\" "\""
+series=3
+ 1 2 "a\\t" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "\\" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "\"" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== s "a" cycle *
+plot
+names=set repeat "a"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Series name	1	*
+== s * cycle "a"
+plot
+names=set repeat "a"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Series name	1	*
+== s "a" * "b" cycle
+plot
+names=set repeat "a" "b"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Series name	2	*
+== s (sarg1) (sarg2 "x") sarg1#2 (sarg3 "d" )
+plot
+names=set normal "arg one" "padded" "arg one" "arg one" "d"
+series=5
+ 1 2 "arg one" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "padded" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "arg one" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "arg one" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "d" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== s sarg3
+setting-error
+! 1:2-7: no value was given for sarg3. Add one with -s, or a default: (sarg3 "default")
+== s sarg0
+setting-error
+! 1:2-7: string arguments are numbered from sarg1
+== s (sarg0 "a")
+setting-error
+! 1:3-8: string arguments are numbered from sarg1
+== s (sarg99999999999 "a")
+setting-error
+! 1:3-18: the number is too large
+== s ("a")
+syntax-error
+! 1:2-3: expected a string, but found '('
+== s (sarg1 "a" "b")
+syntax-error
+! 1:2-3: expected a string, but found '('
+== x 1 * 2 cycle
+plot
+xcols=set cycle 1 2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! X col specifier	2	cycle
+== x 1 cycle 2 *
+plot
+xcols=set repeat 1 2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! X col specifier	2	*
+== x "a b" 2#2 sarg1#2 *
+plot
+xcols=set repeat "a b" 2 2 "arg one" "arg one"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! X col specifier	5	*
+== x * *
+plot
+xcols=default repeat
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== x
+syntax-error
+! 1:1-1: expected a column number or name, but the script ends here
+== x #2
+syntax-error
+! 1:2-3: expected a column number or name, but found '#'
+== x 1#123456
+plot
+xcols=set normal 1
+colors=set normal #123456
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #123456 1 scatter auto ~ solid left
+== x 1#12345678
+syntax-error
+! 1:10-12: did not expect '78' here
+== x 1#1234567
+syntax-error
+! 1:10-11: did not expect '7' here
+== x 99999999999
+setting-error
+! 1:2-13: the number is too large
+== lw 1 2 *
+plot
+widths=set repeat 1 2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line width	2	*
+== lw *
+plot
+widths=set repeat
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line width	0	*
+== lw cycle 2
+plot
+widths=set cycle 2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line width	1	cycle
+== lw
+syntax-error
+! 1:2-2: expected a whole number, but the script ends here
+== skip 1 2 3
+plot
+skips=set normal 1 2 3
+series=3
+ 1 2 "Series" file:"data.tsv" circle 1 #000000 1 scatter auto ~ solid left
+ 1 2 "Series" file:"data.tsv" circle 2 #000000 1 scatter auto ~ solid left
+ 1 2 "Series" file:"data.tsv" circle 3 #000000 1 scatter auto ~ solid left
+== skip *
+plot
+skips=set repeat
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Skip	0	*
+== y 2 lw *
+plot
+ycols=set normal 2
+widths=set repeat
+series=error
+! Line width: there is a '*' or 'cycle', but no value before it.
+== y 2 skip *
+plot
+ycols=set normal 2
+skips=set repeat
+series=error
+! Skip: there is a '*' or 'cycle', but no value before it.
+== ignore $1 0 <
+plot
+ignores=set normal ($1 lt 0000000000000000)
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ($1 lt 0000000000000000) solid left
+== ignore * $1 0 <
+plot
+ignores=set repeat ($1 lt 0000000000000000)
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Ignore expression	1	*
+== ignore cycle $1 0 <
+plot
+ignores=set cycle ($1 lt 0000000000000000)
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Ignore expression	1	cycle
+== ignore cycle o
+setting-error
+! 1:7-12: 'cycle' is not part of an expression
+== ignore * o
+setting-error
+! 1:7-8: '*' needs two values before it
+== ignore * * o
+setting-error
+! 1:9-10: '*' needs two values before it
+== ignore 1 2 * o
+plot
+markers=set normal circle
+ignores=set normal (3ff0000000000000 mul 4000000000000000)
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto (3ff0000000000000 mul 4000000000000000) solid left
+== ignore 1 2 cycle
+setting-error
+! 1:11-16: 'cycle' is not part of an expression
+== ignore \\pi
+setting-error
+! 1:7-10: '\pi' is not something an expression can use
+== ignore 1 +
+setting-error
+! 1:9-10: '+' needs two values before it
+== ignore 1 2 3
+plot
+ignores=set normal 4008000000000000
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto 4008000000000000 solid left
+== ignore "a" "b" and
+plot
+ignores=set normal ("a" and "b")
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ("a" and "b") solid left
+== ignore $x $y or "\\"q\\"" =
+plot
+ignores=set normal (($x or $y) eq "q")
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto (($x or $y) eq "q") solid left
+== ignore (sarg1 "d") 1.5 !=
+plot
+ignores=set normal ("arg one" ne 3ff8000000000000)
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ("arg one" ne 3ff8000000000000) solid left
+== yexp $x
+setting-error
+! 1:5-7: '$x' can only be used with 'ignore'
+== xexp $y
+setting-error
+! 1:5-7: '$y' can only be used with 'ignore'
+== xexp * 1
+plot
+xcols=set repeat 3ff0000000000000
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! X col specifier	1	*
+== xexp cycle 1
+setting-error
+! 1:5-10: 'cycle' is not part of an expression
+== yexp * $1 1000 /
+plot
+ycols=set repeat ($1 div 408f400000000000)
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Y col specifier	1	*
+== yexp $1 2 3 + *
+plot
+ycols=set normal ($1 mul (4000000000000000 add 4008000000000000))
+series=1
+ 1 ($1 mul (4000000000000000 add 4008000000000000)) "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== yexp *
+setting-error
+! 1:5-6: '*' needs two values before it
+== yexp
+syntax-error
+! 1:4-4: expected an expression, but the script ends here
+== yexp 1 2 - 3
+plot
+ycols=set normal 4008000000000000
+series=1
+ 1 4008000000000000 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== yexp $1 2 * *
+setting-error
+! 1:12-13: '*' needs two values before it
+== yexp "a" 2.50 * 007 + 
+plot
+ycols=set normal (("a" mul 4004000000000000) add 401c000000000000)
+series=1
+ 1 (("a" mul 4004000000000000) add 401c000000000000) "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== yexp 1 / 2
+setting-error
+! 1:7-8: '/' needs two values before it
+== yexp 8 $1 $2 //
+plot
+ycols=set normal (4020000000000000 div ($1 div $2))
+series=1
+ 1 (4020000000000000 div ($1 div $2)) "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== yexp 8 $1 $2 //\n
+plot
+ycols=set normal $2
+series=1
+ 1 $2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== yexp 8 $1 $2 // c\n + /
+plot
+ycols=set normal (4020000000000000 div ($1 add $2))
+series=1
+ 1 (4020000000000000 div ($1 add $2)) "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\nend\n
+plot
+sources=set normal inline1:"1 2"
+series=1
+ 1 2 "Series" inline1:"1 2" circle 0 #000000 1 scatter auto ~ solid left
+== start\nend\n
+setting-error
+! 1:0-5: this inline data is empty
+== start\n\nend\n
+plot
+sources=set normal inline1:""
+series=1
+ 1 2 "Series" inline1:"" circle 0 #000000 1 scatter auto ~ solid left
+== start\r\n1 2\r\nend\r\n
+plot
+sources=set normal inline1:"1 2"
+series=1
+ 1 2 "Series" inline1:"1 2" circle 0 #000000 1 scatter auto ~ solid left
+== start *\n1 2\nend\n
+plot
+sources=set repeat inline1:"1 2"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	1	*
+== start\n1 2\nend * \n
+plot
+sources=set repeat inline1:"1 2"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	1	*
+== start\t*\n1 2\nweekend\n
+plot
+sources=set repeat inline1:"1 2\x0awee"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	1	*
+== start\n1 2\nendx\nEnd\n
+plot
+sources=set normal inline1:"1 2\x0aendx"
+series=1
+ 1 2 "Series" inline1:"1 2\x0aendx" circle 0 #000000 1 scatter auto ~ solid left
+== START\n1 2\nEND\nDATA\n3 4\nend\n
+plot
+sources=set normal inline1:"1 2" inline2:"3 4"
+series=2
+ 1 2 "Series" inline1:"1 2" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "Series" inline2:"3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\nend
+syntax-error
+! 1:0-5: the 'end' of this inline data needs a line break after it
+== start 1\nend\n
+syntax-error
+! 1:0-5: 'start' is not an mplot keyword on its own. Inline data starts with this word alone on a line
+! 3:0-0: expected a whole number, but the script ends here
+== Start\n1\nEnd\ncmd "a" "b"
+plot
+sources=set normal inline1:"1" cmd2:"a""b"
+series=2
+ 1 2 "Series" inline1:"1" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "Series" cmd2:"a""b" circle 0 #000000 1 scatter auto ~ solid left
+== cmd * "a" "b c" "\\"d\\""
+plot
+sources=set repeat cmd1:"a""b c""\"d\""
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! File path	1	*
+== cmd "a" *
+syntax-error
+! 1:9-9: expected a marker type, but the script ends here
+== cmd
+syntax-error
+! 1:3-3: expected a string, but the script ends here
+== start\né\nend\n
+plot
+sources=set normal inline1:"é"
+series=1
+ 1 2 "Series" inline1:"é" circle 0 #000000 1 scatter auto ~ solid left
+== // c\ng
+plot
+ticsout=false grid=true time=false
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== g // c
+syntax-error
+! 1:2-4: a '//' comment on the last line needs a line break after it
+== g //
+syntax-error
+! 1:2-4: a '//' comment on the last line needs a line break after it
+== g {- a -} {- b\n-}
+plot
+ticsout=false grid=true time=false
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== g {- a
+syntax-error
+! 1:2-4: this comment is never closed with '-}'
+== g {--}
+plot
+ticsout=false grid=true time=false
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== g {-}
+syntax-error
+! 1:2-4: this comment is never closed with '-}'
+== g {
+syntax-error
+! 1:2-3: unexpected character '{'
+== t "abc
+syntax-error
+! 1:2-3: this string is never closed with '"'
+== t "abc\\"
+plot
+title="abc\\"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== t "abc\\" g "x"
+syntax-error
+! 1:13-14: this string is never closed with '"'
+== t "abc\\\\"
+plot
+title="abc\\"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== t "abc\\\\\\"
+plot
+title="abc\\\\"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== t "a\\\\\\"b"
+plot
+title="a\\\"b"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== t "a\\" "b
+syntax-error
+! 1:8-9: 'b' is not an mplot keyword
+== t "a\nb"
+plot
+title="a\x0ab"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== t ""
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== t " "
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== t "a" t ""
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xl " a " yl " b "
+plot
+x.label="a"
+y.label="b"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== l " a " "b"
+plot
+x.label=" a "
+y.label="b"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== l "a"
+syntax-error
+! 1:5-5: expected a string, but the script ends here
+== l sarg1 "b"
+syntax-error
+! 1:2-7: expected a string, but found 'sarg1'
+== t sarg1 xl sarg2
+plot
+title="arg one"
+x.label="padded"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== out sarg2 font "Arial" font " "
+plot
+out=" padded "
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== font sarg1
+syntax-error
+! 1:5-10: expected a string, but found 'sarg1'
+== fs 12 fs 0
+plot
+size=6/1 4/1 dpi=384 fontsize=0 type=png
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== fs 99999999999
+setting-error
+! 1:3-14: the number is too large
+== w 6 h 3-1/2
+plot
+size=6/1 7/2 dpi=384 fontsize=10 type=png
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== w -6 h -3-1/2
+plot
+size=6/1 7/2 dpi=384 fontsize=10 type=png
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== w -1/2 h -4/6
+plot
+size=1/2 2/3 dpi=384 fontsize=10 type=png
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== w 1/0
+setting-error
+! 1:2-5: the denominator of a fraction cannot be zero
+== w 3.5
+syntax-error
+! 1:2-5: expected a number, but found '3.5'. Write decimals as fractions, like 3-1/2 or 7/2
+== w 1 / 2
+plot
+size=1/2 4/1 dpi=384 fontsize=10 type=png
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== w
+syntax-error
+! 1:1-1: expected a number, but the script ends here
+== h 2147483648
+plot
+size=6/1 2147483648/1 dpi=384 fontsize=10 type=png
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== dpi 0
+setting-error
+! 1:0-5: the dpi must be greater than zero
+== dpi 1
+plot
+size=6/1 4/1 dpi=1 fontsize=10 type=png
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== d1
+plot
+size=6/1 4/1 dpi=1 fontsize=10 type=png
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== lw2red
+plot
+colors=set normal #ff0000
+widths=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #ff0000 2 scatter auto ~ solid left
+== x1y2
+plot
+xcols=set normal 1
+sides=set normal right
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid right
+== x1y 2
+plot
+xcols=set normal 1
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== xl2"a"
+plot
+x2.label="a"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== x2l"a"
+plot
+x2.label="a"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== x2"a"
+plot
+xcols=set normal 2 "a"
+series=2
+ 2 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ "a" 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== y2 y1 y2#2 y1 *
+plot
+sides=set repeat right left right right left
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Y axis side (left/right)	5	*
+== y2 cycle
+plot
+sides=set cycle right
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Y axis side (left/right)	1	cycle
+== y2#2 *
+syntax-error
+! 1:6-6: expected a marker type, but the script ends here
+== y2#2 * o
+plot
+markers=set repeat circle
+sides=set normal right right
+series=2
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid right
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid right
+== time
+plot
+ticsout=false grid=false time=true
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== tf "yyyy-mm-dd"
+plot
+ticsout=false grid=false time=true
+timeformat="yyyy-mm-dd"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== tf "%H"
+plot
+ticsout=false grid=false time=true
+timeformat="%H"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== tf "hh:mm"
+plot
+ticsout=false grid=false time=true
+timeformat="hh:mm"
+warning="Warning: in time format \"hh:mm\", 'm' after an hour and ':' is month. Use 'n' or 'nn' for minutes."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== tf "yyy"
+setting-error
+! 1:3-8: 'yyy' is not valid in time format "yyy"; use yy or yyyy. Use a backslash or single quotes for literal text.
+== tf "'abc"
+setting-error
+! 1:3-9: Unterminated single quote in time format "'abc".
+== tf "'abc' \\\\d am/pm AMPM cc"
+plot
+ticsout=false grid=false time=true
+timeformat="'abc' \\d am/pm AMPM cc"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== tf ""
+plot
+ticsout=false grid=false time=true
+timeformat=""
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== isodate
+plot
+ticsout=false grid=false time=true
+timeformat="%Y-%m-%d"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xf "hh:nn"
+plot
+x.format="hh:nn"
+ticsout=false grid=false time=true
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xf "%.2f"
+plot
+x.format="%.2f"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xf "%"
+plot
+x.format="%"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xf " "
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xf "mmmmm"
+setting-error
+! 1:3-10: 'mmmmm' is not valid in time format "mmmmm"; use m, mm, mmm, or mmmm. Use a backslash or single quotes for literal text.
+== yf "%g" yf ""
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== svg
+plot
+size=6/1 4/1 dpi=384 fontsize=10 type=svg
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== ps eps
+plot
+size=6/1 4/1 dpi=384 fontsize=10 type=eps
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== ps
+syntax-error
+! 1:2-2: expected 'eps', but the script ends here
+== eps
+syntax-error
+! 1:0-3: did not expect 'eps' here
+== postscript eps svg
+plot
+size=6/1 4/1 dpi=384 fontsize=10 type=svg
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== top ur
+plot
+legend=auto upper_right cols=0 rows=0
+warning="Warning: legend position 'ur' overrides earlier 'top'; only the last one is used."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== above upperright bl bottomleft aboveright right ul br
+plot
+legend=auto bottom_right cols=0 rows=0
+warning="Warning: legend position 'upperright' overrides earlier 'above'; only the last one is used."
+warning="Warning: legend position 'bl' overrides earlier 'upperright'; only the last one is used."
+warning="Warning: legend position 'bottomleft' overrides earlier 'bl'; only the last one is used."
+warning="Warning: legend position 'aboveright' overrides earlier 'bottomleft'; only the last one is used."
+warning="Warning: legend position 'right' overrides earlier 'aboveright'; only the last one is used."
+warning="Warning: legend position 'ul' overrides earlier 'right'; only the last one is used."
+warning="Warning: legend position 'br' overrides earlier 'ul'; only the last one is used."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== key
+plot
+legend=on default cols=0 rows=0
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== nokey key
+plot
+legend=on default cols=0 rows=0
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== legendcols 3 legendcols 0 rows 2
+plot
+legend=auto default cols=0 rows=2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== cols
+syntax-error
+! 1:4-4: expected a whole number, but the script ends here
+== sep "," ";" *
+plot
+separators=set repeat "," ";"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Separator	2	*
+== sep *
+setting-error
+! 1:0-5: 'sep' needs at least one separator, like ","
+== sep
+syntax-error
+! 1:3-3: expected a string, but the script ends here
+== sep ""
+plot
+separators=set normal ""
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter "" ~ solid left
+== sep "a"#3 cycle
+plot
+separators=set cycle "a" "a" "a"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Separator	3	cycle
+== , * tab ws *
+plot
+separators=set repeat comma tab whitespace
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Separator	3	*
+== comma csv CSV,tab*ws
+plot
+separators=set repeat comma comma comma comma tab whitespace
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Separator	6	*
+== csv cycle
+syntax-error
+! 1:9-9: expected a marker type, but the script ends here
+== bs 2
+plot
+binsizes=set normal 2/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== bs * 1/2
+plot
+binsizes=set repeat 1/2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== bs 1-1/2 *
+plot
+binsizes=set repeat 3/2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== bs * 2 *
+plot
+binsizes=set repeat 2/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== bs -1 y 2
+plot
+ycols=set normal 2
+binsizes=set normal -1/1
+series=error
+! The bin size must be greater than zero.
+== bs 0 y 2
+plot
+ycols=set normal 2
+binsizes=set normal 0/1
+series=error
+! The bin size must be greater than zero.
+== histogram bs 1 2
+syntax-error
+! 1:15-16: did not expect '2' here
+== hist fstep point xy lines
+plot
+markers=default normal none
+styles=set normal boxes fstep scatter scatter line
+series=5
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 boxes auto ~ solid left
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 fstep auto ~ solid left
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "Series" file:"data.tsv" none 0 #000000 4 line auto ~ solid left
+== hist#2 cycle
+syntax-error
+! 1:12-12: expected a marker type, but the script ends here
+== dash
+plot
+dashes=set normal dashed
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ dashed left
+== dashed * solid nodash#3
+plot
+dashes=set repeat dashed solid solid solid solid
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Dash type	5	*
+== dashed cycle
+plot
+dashes=set cycle dashed
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Dash type	1	cycle
+== solid#2 *
+syntax-error
+! 1:9-9: expected a marker type, but the script ends here
+== dt ".-" "_ " *
+plot
+dashes=set repeat ".-" "_ "
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Dash type	2	*
+== dt * cycle
+plot
+dashes=default repeat
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== dt ".-" cycle *
+plot
+dashes=set repeat ".-"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Dash type	1	*
+== dt ""
+setting-error
+! 1:3-5: a dash pattern cannot be empty
+== dt "x"
+setting-error
+! 1:3-6: a dash pattern can only have '.', '-', '_' and spaces
+== dt sarg1
+setting-error
+! 1:3-8: a dash pattern can only have '.', '-', '_' and spaces
+== dt
+syntax-error
+! 1:2-2: expected a dash pattern, like ".-", but the script ends here
+== xticadd 5
+plot
+x.extra=5/1:~ 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xticadd 5 " a "
+plot
+x.extra=5/1:"a" 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xticadd "a" 5
+plot
+x.extra=5/1:"a" 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xticadd "a"
+syntax-error
+! 1:11-11: expected a number, but the script ends here
+== xticadd 5-1/2 "\\\\"
+plot
+x.extra=11/2:"\\" 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== addytick2 1 xtickadd2 "x" -1/2 addytic "b" 3
+plot
+y.extra=3/1:"b" 
+x2.extra=-1/2:"x" 
+y2.extra=1/1:~ 
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xtics 0 1 2 xticlabels "a" "b" "c" y 2
+plot
+x.tics=0/1 1/1 2/1
+x.ticlabels=set normal "a" "b" "c"
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== xtics 0 1 2 xticlabels "a" "b" y 2
+plot
+x.tics=0/1 1/1 2/1
+x.ticlabels=set normal "a" "b"
+ycols=set normal 2
+checks=error
+! The supplied number of x tic labels (2) does not equal the number of tics (3).
+== xtics 0 2/3 2 xticlabels "a" "b" "c" "d" y 2
+plot
+x.tics=0/1 2/3 2/1
+x.ticlabels=set normal "a" "b" "c" "d"
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== xtics 0 2/3 1 xticlabels "a" "b" y 2
+plot
+x.tics=0/1 2/3 1/1
+x.ticlabels=set normal "a" "b"
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== xtics 0 1 2 xticlabels "a" * y 2
+plot
+x.tics=0/1 1/1 2/1
+x.ticlabels=set repeat "a"
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== xtics 0 0 2 xticlabels "a" y 2
+plot
+x.tics=0/1 0/1 2/1
+x.ticlabels=set normal "a"
+ycols=set normal 2
+checks=error
+! The step between x tics cannot be zero.
+== xtics 0 0 2 y 2
+plot
+x.tics=0/1 0/1 2/1
+ycols=set normal 2
+checks=error
+! The step between x tics cannot be zero.
+== xstep 0 y 2
+plot
+x.tics=~ 0/1 ~
+ycols=set normal 2
+checks=error
+! The step between x tics cannot be zero.
+== xstep 1/2 y 2
+plot
+x.tics=~ 1/2 ~
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== xtics 0 1 5 xstep 2 y 2
+plot
+x.tics=0/1 2/1 5/1
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== xticlabels "a" y 2
+plot
+x.ticlabels=set normal "a"
+ycols=set normal 2
+checks=error
+! Explicit x tic labels were provided, but no explicit x tic range (`xtics`) was provided.
+== yticlabels "a" y 2
+plot
+y.ticlabels=set normal "a"
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== xticlabels "a" xstep 2 y 2
+plot
+x.tics=~ 2/1 ~
+x.ticlabels=set normal "a"
+ycols=set normal 2
+checks=error
+! Explicit x tic labels were provided, but no explicit x tic range (`xtics`) was provided.
+== y2tics 0 1 2 y2ticlabels "a" "b" y 2
+plot
+y2.tics=0/1 1/1 2/1
+y2.ticlabels=set normal "a" "b"
+ycols=set normal 2
+checks=error
+! The supplied number of y2 tic labels (2) does not equal the number of tics (3).
+== x2tics 2 -1 0 x2ticlabels "a" "b" "c" y 2
+syntax-error
+! 1:14-25: 'x2ticlabels' is not supported
+== y 2 3 s "a" "b" red blue lw 1 2 o plus line scatter skip 0 1 f "a"
+plot
+names=set normal "a" "b"
+ycols=set normal 2 3
+sources=set repeat file:"a"
+markers=set normal circle plus
+skips=set normal 0 1
+colors=set normal #ff0000 #0000ff
+widths=set normal 1 2
+styles=set normal line scatter
+series=2
+ 1 2 "a" file:"a" circle 0 #ff0000 1 line auto ~ solid left
+ 1 3 "b" file:"a" plus 1 #0000ff 2 scatter auto ~ solid left
+== y 2 3 s "a"
+plot
+names=set normal "a"
+ycols=set normal 2 3
+series=error
+! All series array lengths must be equal. Found:
+! Y col specifier	2
+! Series name	1
+== y 2 *
+plot
+ycols=set repeat 2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Y col specifier	1	*
+== y 2 * red cycle
+plot
+ycols=set repeat 2
+colors=set cycle #ff0000
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Y col specifier	1	*
+! Line color	1	cycle
+== y 2 3 4 red blue cycle o * s "a" "b" "c" ws * nodash solid dash
+plot
+names=set normal "a" "b" "c"
+ycols=set normal 2 3 4
+markers=set repeat circle
+colors=set cycle #ff0000 #0000ff
+separators=set repeat whitespace
+dashes=set normal solid solid dashed
+series=3
+ 1 2 "a" file:"data.tsv" circle 0 #ff0000 1 scatter whitespace ~ solid left
+ 1 3 "b" file:"data.tsv" circle 0 #0000ff 1 scatter whitespace ~ solid left
+ 1 4 "c" file:"data.tsv" circle 0 #ff0000 1 scatter whitespace ~ dashed left
+== y 2 3 o nomarker
+plot
+ycols=set normal 2 3
+markers=set normal circle none
+series=2
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 3 "Series" file:"data.tsv" none 0 #000000 4 scatter auto ~ solid left
+== y 2 3 m nomark lw 7 *
+plot
+ycols=set normal 2 3
+markers=set normal none
+widths=set repeat 7
+series=error
+! All series array lengths must be equal. Found:
+! Y col specifier	2
+! Marker	1
+== y 2 time xexp $1 2 +
+plot
+ticsout=false grid=false time=true
+xcols=set normal ($1 add 4000000000000000)
+ycols=set normal 2
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== y 2 xexp $1 2 + ignore $y 0 >
+plot
+xcols=set normal ($1 add 4000000000000000)
+ycols=set normal 2
+ignores=set normal ($y gt 0000000000000000)
+series=1
+ ($1 add 4000000000000000) 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ($y gt 0000000000000000) solid left
+== red green blue black orange ccblue ccgray ccmaroon ccgreen ccyellow cycle
+plot
+colors=set cycle #ff0000 #008000 #0000ff #000000 #ffa500 #004987 #54585a #500000 #19913a #fdc400
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line color	10	cycle
+== rgb 1 2 3 RGB 255 0 0 *
+plot
+colors=set repeat #010203 #ff0000
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+! Line color	2	*
+== rgb 256 0 0
+setting-error
+! 1:4-7: color values go from 0 to 255
+== rgb 1 2
+syntax-error
+! 1:7-7: expected a whole number from 0 to 255, but the script ends here
+== #abcdef #ABCDEF * #12345g
+syntax-error
+! 1:18-19: did not expect '#' here
+== #12345
+syntax-error
+! 1:0-1: did not expect '#' here
+== lm 5 rm -1/2 lmargin 1-1/2
+plot
+margins=3/2 -1/2
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== colordata
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== stdin
+syntax-error
+! 1:0-5: 'stdin' is not an mplot keyword
+== gnuplot "a"
+syntax-error
+! 1:0-7: raw gnuplot commands are not supported, because mplot draws the plot itself
+== gnuplot
+syntax-error
+! 1:0-7: raw gnuplot commands are not supported, because mplot draws the plot itself
+== gnuplot "a" x
+syntax-error
+! 1:0-7: raw gnuplot commands are not supported, because mplot draws the plot itself
+! 1:13-13: expected a column number or name, but the script ends here
+== g --- t "a" ----- t "b"
+plot
+ticsout=false grid=true time=false
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+plot
+title="a"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+plot
+title="b"
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== ---
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== g ---
+plot
+ticsout=false grid=true time=false
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== --- ---
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== g -- g
+syntax-error
+! 1:2-3: did not expect '-' here
+== -
+syntax-error
+! 1:0-1: did not expect '-' here
+== 1
+syntax-error
+! 1:0-1: did not expect '1' here
+== "a"
+syntax-error
+! 1:0-3: did not expect a string here
+== (
+syntax-error
+! 1:0-1: did not expect '(' here
+== sarg1
+syntax-error
+! 1:0-5: did not expect 'sarg1' here
+== auto
+syntax-error
+! 1:0-4: did not expect 'auto' here
+== to 5
+syntax-error
+! 1:0-2: did not expect 'to' here
+== n
+syntax-error
+! 1:0-1: did not expect 'n' here
+== cycle
+syntax-error
+! 1:5-5: expected a marker type, but the script ends here
+== *
+syntax-error
+! 1:1-1: expected a marker type, but the script ends here
+== q
+syntax-error
+! 1:0-1: 'q' is not an mplot keyword
+== é
+syntax-error
+! 1:0-1: unexpected character 'é'
+== \x0c
+syntax-error
+! 1:0-1: unexpected character with code 0x0C
+== \x00
+syntax-error
+! 1:0-1: unexpected character with code 0x00
+== g g
+syntax-error
+! 1:1-2: unexpected character ' '
+== xy2
+syntax-error
+! 1:2-3: did not expect '2' here
+== xyy 2
+plot
+ycols=set normal 2
+styles=set normal scatter
+series=1
+ 1 2 "Series" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== ylylim 0 1
+syntax-error
+! 1:2-6: expected a string, but found 'ylim'
+== xlim2 0 1 x2r 1 2 ylimit2 * 1 y2lim 1 *
+plot
+x2.range=1/1 2/1
+y2.range=1/1 *
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xlow 1 xhigh 2 ylow 3 yhigh 4
+plot
+x.range=1/1 2/1
+y.range=3/1 4/1
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== grid g gg
+plot
+ticsout=false grid=true time=false
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== ticsout outtics ticksout outticks
+plot
+ticsout=true grid=false time=false
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== ylow *
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== ylow auto
+plot
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== ylow cycle
+syntax-error
+! 1:5-10: expected a number, date, '*' or 'auto', but found 'cycle'
+== $1
+syntax-error
+! 1:0-2: did not expect '$1' here
+== T12:30
+syntax-error
+! 1:0-6: did not expect 'T12:30' here
+== xmin 2024-01-01 T12:30:30
+plot
+x.range=@1704112230 *
+warning="Warning: the x range has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== xmin 2024-01-01T24:00
+syntax-error
+! 1:15-18: 'T24' is not an mplot keyword
+== xmin 2024-01-01T12:60
+syntax-error
+! 1:15-18: 'T12' is not an mplot keyword
+== xmin 2024-01-01T12:30:60
+syntax-error
+! 1:21-22: did not expect ':' here
+== xmin 2024-01-0112:30
+plot
+x.range=@1704112200 *
+warning="Warning: the x range has a date, but x is not a time axis. Add `time`."
+series=error
+! At least one array for the series needs a length, but all that are set use '*' or 'cycle'. Say how many series there are with `s` or `y`, for example.
+== t "a"xl"b"s"c"#2"d"
+plot
+title="a"
+x.label="b"
+names=set normal "c" "c" "d"
+series=3
+ 1 2 "c" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "c" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "d" file:"data.tsv" circle 0 #000000 1 scatter auto ~ solid left
+== f "file.tsv"\nfont "Arial"\nw 6\nh 3-1/2 {- Rational numbers are used -}\nfs 8 {- fontsize -}\ndpi 300\nout "plot.png"\n\n{- data formats -}\nsep "," {- or -}\ntab\n,\n\nct "Chart Title"\n\nxl "X Axis Label"\nyl "Y Axis Label"\n\nx 1 {- x column -}\ny 2 {- y column -}\n{- Can also do it by name -}\n\ng {- grid -}\n\nSTART\n1 2\n3 4\nEND\n\nxr 0:100 {- x range -}\nxr :100\nxr 0:\nyr 0 to 10\n\n{- marker types -}\no + -\n\ns "Series 1" "Series 2"\n\nlw 2 {- line width -}\ndt ".-" "--" {- dash types -}\ntext "My Label" 10 20 {- place a text annotation (aliases: note annotation) -}\ntext 10 20 "My Label" {- string may also come last -}\ntext "My Label" 10 20 sw {- optional anchor: c n s e w ne nw se sw l r, in any position -}\ntext 2024-01-01T12:00 20 "My Label" {- date/time coordinates for time axes -}\narrow 10 20 30 35 {- draw an arrow annotation -}\nxhighlight 10 20 {- shade a background band between x=10 and x=20, light gray by default -}\nxhighlight 2024-01-01 2024-01-02T12:00 #ffe0e0 {- datetime bounds, optional color (aliases: highlightx xrect rectx) -}\nyhighlight 0 5 rgb 200 230 255 {- horizontal band (aliases: highlighty yrect recty) -}\n\n{- time axis settings -}\ntime\ntf "%Y-%m-%d"\ntf "yyyy-mm-ddThh:nn:ss" {- y m d h(24) c(12) n(minute) s ampm, case-insensitive -}\nxf "mmm d c ampm" {- Jan 5 9 pm, doubled letters zero pad -}\nisodate {- for "%Y-%m-%d" -}\n\n{- legend locations -}\ntop right ul upperleft ur upperright\n\n{- colors -}\n#000000 {- hex -}\nrgb 123 124 125 {- rgb -}\nred green blue black orange ccblue ccgray ccmaroon ccgreen ccyellow {- named -}\n
+syntax-error
+! 31:3-4: expected a number, date, '*' or 'auto', but found ':'
+! 33:0-2: expected a number, date, '*' or 'auto', but found 'yr'
+! 36:2-3: did not expect '+' here
+== start\n1 2\n3 4\nend\nstart\n5 6\n7 8\nend\nsep* " "\n\nxr 0:8\nyr 0:9\ns "series1"*\n
+plot
+x.range=0/1 8/1
+y.range=0/1 9/1
+names=set repeat "series1"
+sources=set normal inline1:"1 2\x0a3 4" inline2:"5 6\x0a7 8"
+separators=set repeat " "
+series=2
+ 1 2 "series1" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter " " ~ solid left
+ 1 2 "series1" inline2:"5 6\x0a7 8" circle 0 #000000 1 scatter " " ~ solid left
+== start\n0\t0\n10\t10\nend\ntext "plain" 1 1\ntext "a" 2 2 s\ntext sw "b" 3 3\ntext "c" ne 4 4\ntext 5 5 c "d"\ntext 6 6 "e" w\ns "Series 1"\n
+plot
+text="plain" 1/1 1/1 ~
+text="a" 2/1 2/1 s
+text="b" 3/1 3/1 sw
+text="c" 4/1 4/1 ne
+text="d" 5/1 5/1 c
+text="e" 6/1 6/1 w
+names=set normal "Series 1"
+sources=set normal inline1:"0\x090\x0a10\x0910"
+series=1
+ 1 2 "Series 1" inline1:"0\x090\x0a10\x0910" circle 0 #000000 1 scatter auto ~ solid left
+== ps eps\nstart\n1\t2\n2\t4\nend\n
+plot
+size=6/1 4/1 dpi=384 fontsize=10 type=eps
+sources=set normal inline1:"1\x092\x0a2\x094"
+series=1
+ 1 2 "Series" inline1:"1\x092\x0a2\x094" circle 0 #000000 1 scatter auto ~ solid left
+== f* "test1.txt"\ns "Series 1" "Series 2" "Series 3"\nred rgb 0 255 0 cycle\nx * 1\ny 2 3 4\nxy line line\ncsv csv csv\nxlabel "X label"\nylabel "Y label"\n
+plot
+x.label="X label"
+y.label="Y label"
+names=set normal "Series 1" "Series 2" "Series 3"
+xcols=set repeat 1
+ycols=set normal 2 3 4
+sources=set repeat file:"test1.txt"
+markers=default normal none
+colors=set cycle #ff0000 #00ff00
+styles=set normal scatter line line
+separators=set normal comma comma comma
+series=3
+ 1 2 "Series 1" file:"test1.txt" circle 0 #ff0000 1 scatter comma ~ solid left
+ 1 3 "Series 2" file:"test1.txt" none 0 #00ff00 4 line comma ~ solid left
+ 1 4 "Series 3" file:"test1.txt" none 0 #ff0000 4 line comma ~ solid left
+== START\n1 2 3\n4 5 6\n7 8 9\nEND\nyexp $2 $3 +\nx 1 *\nout "expressions.png"\ns "My Series"\n
+plot
+out="expressions.png"
+names=set normal "My Series"
+xcols=set repeat 1
+ycols=set normal ($2 add $3)
+sources=set normal inline1:"1 2 3\x0a4 5 6\x0a7 8 9"
+series=1
+ 1 ($2 add $3) "My Series" inline1:"1 2 3\x0a4 5 6\x0a7 8 9" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2 3\n4 5 6\n7 8 9\n10 11 12\nend\n\nignore $1 5 >\nx* 1 y 2\n
+plot
+xcols=set repeat 1
+ycols=set normal 2
+sources=set normal inline1:"1 2 3\x0a4 5 6\x0a7 8 9\x0a10 11 12"
+ignores=set normal ($1 gt 4014000000000000)
+series=1
+ 1 2 "Series" inline1:"1 2 3\x0a4 5 6\x0a7 8 9\x0a10 11 12" circle 0 #000000 1 scatter auto ($1 gt 4014000000000000) solid left
+== \nstart*\n1 2 3\n3 4 4\nend\n\nx 1 * y 2 #2 3 #2\n
+plot
+xcols=set repeat 1
+ycols=set normal 2 2 3 3
+sources=set repeat inline1:"1 2 3\x0a3 4 4"
+series=4
+ 1 2 "Series" inline1:"1 2 3\x0a3 4 4" circle 0 #000000 1 scatter auto ~ solid left
+ 1 2 "Series" inline1:"1 2 3\x0a3 4 4" circle 0 #000000 1 scatter auto ~ solid left
+ 1 3 "Series" inline1:"1 2 3\x0a3 4 4" circle 0 #000000 1 scatter auto ~ solid left
+ 1 3 "Series" inline1:"1 2 3\x0a3 4 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2 3\n4 5 6\n7 8 9\nend*\n\nignore $1 2 > $1 6 < and\nignore $1 2 < $1 6 > or\n
+plot
+sources=set repeat inline1:"1 2 3\x0a4 5 6\x0a7 8 9"
+ignores=set normal (($1 gt 4000000000000000) and ($1 lt 4018000000000000)) (($1 lt 4000000000000000) or ($1 gt 4018000000000000))
+series=2
+ 1 2 "Series" inline1:"1 2 3\x0a4 5 6\x0a7 8 9" circle 0 #000000 1 scatter auto (($1 gt 4000000000000000) and ($1 lt 4018000000000000)) solid left
+ 1 2 "Series" inline1:"1 2 3\x0a4 5 6\x0a7 8 9" circle 0 #000000 1 scatter auto (($1 lt 4000000000000000) or ($1 gt 4018000000000000)) solid left
+== svg\nstart\n1\t2\n2\t4\nend\n
+plot
+size=6/1 4/1 dpi=384 fontsize=10 type=svg
+sources=set normal inline1:"1\x092\x0a2\x094"
+series=1
+ 1 2 "Series" inline1:"1\x092\x0a2\x094" circle 0 #000000 1 scatter auto ~ solid left
+== dpi 300\nw 6\nh 4\nSTART\n1 2\n3 4\nEND\n
+plot
+size=6/1 4/1 dpi=300 fontsize=10 type=png
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== cmd "awk" "{ print $1, $2 }" "cmd_test_data.txt"\nsep " "\nout "cmd2.png"\n
+plot
+out="cmd2.png"
+sources=set normal cmd1:"awk""{ print $1, $2 }""cmd_test_data.txt"
+separators=set normal " "
+series=1
+ 1 2 "Series" cmd1:"awk""{ print $1, $2 }""cmd_test_data.txt" circle 0 #000000 1 scatter " " ~ solid left
+== start\n1 2\n3 4\n5 6\nend\n\nignore $x 1.5 >\n
+plot
+sources=set normal inline1:"1 2\x0a3 4\x0a5 6"
+ignores=set normal ($x gt 3ff8000000000000)
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4\x0a5 6" circle 0 #000000 1 scatter auto ($x gt 3ff8000000000000) solid left
+== start\n1 2\n3 4\nend\nout "plot1.png"\nws\n----\nstart\n5 6\n7 8\nend\nout "plot2.png"\nws\n
+plot
+out="plot1.png"
+sources=set normal inline1:"1 2\x0a3 4"
+separators=set normal whitespace
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter whitespace ~ solid left
+plot
+out="plot2.png"
+sources=set normal inline1:"5 6\x0a7 8"
+separators=set normal whitespace
+series=1
+ 1 2 "Series" inline1:"5 6\x0a7 8" circle 0 #000000 1 scatter whitespace ~ solid left
+== cmd "awk" "BEGIN { print 3.1, 4.1; print 1.1, 2.1; print 5.1, 6.1 }"\nsep " "\nout "cmd.png"\n
+plot
+out="cmd.png"
+sources=set normal cmd1:"awk""BEGIN { print 3.1, 4.1; print 1.1, 2.1; print 5.1, 6.1 }"
+separators=set normal " "
+series=1
+ 1 2 "Series" cmd1:"awk""BEGIN { print 3.1, 4.1; print 1.1, 2.1; print 5.1, 6.1 }" circle 0 #000000 1 scatter " " ~ solid left
+== f "testdata.tsv"\n-\nt "My title" "X Label" "Y Label"\ng\n\n#004987\nskip 1\ns "series"\n
+syntax-error
+! 2:0-1: did not expect '-' here
+! 3:13-22: did not expect a string here
+== t "My title"\n\nx 1\ny 2 3 f "data.csv" "data2.txt"\nline xy\ng\n\nxl (sarg2 "My label")\nyl (sarg1 "My y label")\n\n#004987\n\ns "series 1"\nskip 1 s "series 2"\n
+plot
+title="My title"
+x.label="padded"
+y.label="arg one"
+ticsout=false grid=true time=false
+names=set normal "series 1" "series 2"
+xcols=set normal 1
+ycols=set normal 2 3
+sources=set repeat file:"data.csv" file:"data2.txt"
+markers=default normal none
+skips=set normal 1
+colors=set normal #004987
+styles=set normal line scatter
+series=error
+! All series array lengths must be equal. Found:
+! X col specifier	1
+! Y col specifier	2
+! Series name	2
+! Skip	1
+! Line color	1
+! Series style	2
+== START\n1 2\n3 4\nEND\nxl sarg1\nyl (sarg2 "Default y label")\n
+plot
+x.label="arg one"
+y.label="padded"
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== svg\ndpi 300\nfont "Arial"\nfs 8\nout "plot.svg"\nSTART\n1 2\n3 4\nEND\n
+plot
+size=6/1 4/1 dpi=300 fontsize=8 type=svg
+font="Arial"
+out="plot.svg"
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\nlw2red\n
+plot
+sources=set normal inline1:"1 2\x0a3 4"
+colors=set normal #ff0000
+widths=set normal 2
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #ff0000 2 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\nbinsize 5\n
+plot
+sources=set normal inline1:"1 2\x0a3 4"
+binsizes=set normal 5/1
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\nignore $1 \\foo\n
+setting-error
+! 5:10-14: '\foo' is not something an expression can use
+== start\n1 2\n3 4\nend\ngnuplot "set logscale y" "set key left"\n
+syntax-error
+! 5:0-7: raw gnuplot commands are not supported, because mplot draws the plot itself
+== start\n1 2\n3 4\nend\ny 2 #2 #004987*\n
+plot
+ycols=set normal 2 2
+sources=set normal inline1:"1 2\x0a3 4"
+colors=set repeat #004987
+series=error
+! All series array lengths must be equal. Found:
+! Y col specifier	2
+! File path	1
+== start\n1 2\n3 4\nend\nh 3.5\n
+syntax-error
+! 5:2-5: expected a number, but found '3.5'. Write decimals as fractions, like 3-1/2 or 7/2
+== start\n1 2\n3 4\nend\nxr 0.5:1\n
+syntax-error
+! 5:3-6: expected a number, date, '*' or 'auto', but found '0.5'. Write decimals as fractions, like 3-1/2 or 7/2
+== start\n1 2\n3 4\nend\ndt ".-" "--" *\n
+plot
+sources=set normal inline1:"1 2\x0a3 4"
+dashes=set repeat ".-" "--"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ ".-" left
+== start\n1 2\n3 4\nend\nxr 10:20\n
+syntax-error
+! 5:3-8: expected a number, date, '*' or 'auto', but '10:20' is a time of day. To separate two numbers, use 'to' or put spaces around the ':'
+== start\n1 2\n3 4\nend\nxr 0:100\n
+plot
+x.range=0/1 100/1
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\ntext "a" 1 2 s "name"\n
+plot
+text="a" 1/1 2/1 ~
+names=set normal "name"
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "name" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\ntext "a" 1 2 w 6\n
+plot
+text="a" 1/1 2/1 ~
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\nxhighlight 1 2 red *\n
+plot
+highlight=x 1/1 2/1 #d3d3d3
+sources=set normal inline1:"1 2\x0a3 4"
+colors=set repeat #ff0000
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #ff0000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\nxhighlight 1 2 red\n
+plot
+highlight=x 1/1 2/1 #ff0000
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\nxr 1 -2/3\n
+plot
+x.range=1/1 -2/3
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\nxtics 1 -2/3 5\n
+plot
+x.tics=1/1 -2/3 5/1
+sources=set normal inline1:"1 2\x0a3 4"
+series=1
+ 1 2 "Series" inline1:"1 2\x0a3 4" circle 0 #000000 1 scatter auto ~ solid left
+== start\n1 2\n3 4\nend\nlwred\n
+syntax-error
+! 5:2-5: expected a whole number, but found 'red'

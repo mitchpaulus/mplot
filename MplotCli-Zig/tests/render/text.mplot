@@ -1,0 +1,14 @@
+font "Noto Serif"
+fontSize 12
+ct "Markup: x_i^2, H_2O, e^{-t/{\\tau}}, 10^{-3} and \\_plain\\_
+on two lines"
+xl "ΔT (°C) ≤ 5 µm — naïve 温度"
+yl "CO_2 (ppm)"
+start
+1 400
+2 430
+3 420
+end
+line square
+s "ppm"
+text "peak_{max}" 2 430 n

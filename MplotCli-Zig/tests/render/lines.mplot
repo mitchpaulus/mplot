@@ -1,0 +1,12 @@
+ct "Lines, colors and dashes"
+l "Angle (rad)" "Value"
+f "data/waves.txt"*
+x 1* y 2 3 4 5
+s "sin x" "cos x" "sin x e^{-x/4}" "ramp"
+line*
+ccblue ccmaroon ccgreen #ff8800
+solid dashed dt "-." "_ ."
+lw 4 4 6 3
+ws*
+g
+top

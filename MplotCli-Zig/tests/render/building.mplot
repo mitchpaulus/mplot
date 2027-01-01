@@ -1,0 +1,14 @@
+ct "Power and flow"
+f "data/building.tsv"*
+x "time" *
+y "power" "flow"
+tf "mm/dd/yyyy cc:nn ampm"
+tab*
+line*
+y1 y2
+yl "Power (kW)" yl2 "Flow (gpm)"
+yr2 0 20
+ccblue ccmaroon
+s "Power" "Flow"
+above
+xhighlight 2026-03-02T18:00 2026-03-03T06:00

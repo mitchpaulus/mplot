@@ -1,0 +1,8 @@
+ct "The legend moves out of the way"
+start
+0 0 1
+5 6 5
+10 10 9
+end*
+x 1* y 2 3 line*
+red blue

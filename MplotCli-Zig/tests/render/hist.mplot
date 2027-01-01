@@ -1,0 +1,14 @@
+ct "Histogram"
+start
+0 4
+1 9
+2 17
+3 21
+4 14
+5 8
+6 3
+end
+hist binsize 3/4
+ccblue
+xl "Bin" yl "Count"
+g

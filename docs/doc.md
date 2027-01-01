@@ -10,7 +10,7 @@ Current CLI help (from `MplotCli/Program.cs`):
 mplot - plotting DSL
 
 USAGE:
-mplot [-g] [-s STRING]* FILE
+mplot [-c | -g] [-s STRING]* [OVERRIDES] FILE
 mplot -d FILE
 mplot -h | --help
 mplot --headers FILE
@@ -24,6 +24,13 @@ OPTIONS
  -g        Write directly to gnuplot file of same name.
  -s STRING Add a string argument (used as sargXX in code)
 
+OVERRIDES
+These win over what the file sets, for every plot in the file.
+ --dpi INT          Dots per inch of png and svg output (as 'dpi', default 384). No effect on eps.
+ --font-name NAME   Font name (as 'font')
+ --font-size INT    Font size in points (as 'fs')
+ --output-type TYPE png, svg, or eps. A file named by 'out' is used as written.
+
 COMMANDS
  keywords  Print every keyword as KIND<tab>KEYWORD, for editor syntax files.
  lsp       Run the language server over stdin/stdout.
@@ -33,6 +40,12 @@ Additional input behavior implemented in `Main()`:
 
 - If stdin is redirected, input may be read from stdin with no file argument.
 - `-` can be used as the file argument to force stdin input.
+
+Override behavior:
+
+- `--dpi`, `--font-name`, `--font-size`, and `--output-type` replace the script's `dpi`, `font`, `fs`, and `svg` / `postscript eps` settings. They are applied to each plot of a multi-plot file.
+- `--output-type` takes `png`, `svg`, or `eps` (case-insensitive). With `-c` and no `out` in the script, the written file takes the matching extension.
+- `--output-type` does not rename a file set by `out`. The data is written to that file as named, and a warning goes to standard error when its extension does not match the type.
 
 `mplot lsp` runs a Language Server Protocol server over stdin/stdout (diagnostics, hover, keyword completion, and column-name completion in `x`/`y`/`xexp`/`yexp`/`ignore` from the header line of the plot's data files).
 Point an editor's LSP client at the command `mplot lsp` for `*.mplot` files.
@@ -153,6 +166,9 @@ ct "Plot B"
 - `font` / `fo` `<STRING>`
 - `fs` / `fontSize` `<INT>`
 - `dpi` / `d` `<INT>`
+  - dots per inch of png and svg output; default `384`
+  - text, markers, and line widths keep their physical size, so only the pixel dimensions change
+  - no effect on eps output, which is sized in inches
 - `svg` (use the svg gnuplot terminal instead of pngcairo; `-c` writes a `.svg` file)
 - `postscript eps` / `ps eps` (use the gnuplot postscript terminal in eps mode instead of pngcairo; `-c` writes a `.eps` file; `font` takes a PostScript font name such as `Helvetica`)
 

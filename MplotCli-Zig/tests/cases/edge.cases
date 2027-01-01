@@ -1,0 +1,402 @@
+g
+text "a" 1 2 s "name"
+text "a" 1 2 w 6
+text "a" 1 2 w -6
+text "a" 1 2 l "x" "y"
+text "a" 1 2 l
+text "a" 1 2 s
+text "a" 1 2 s * o
+text "a" 1 2 s * red
+text "a" 1 2 s * * o
+text "a" 1 2 s cycle cycle o
+text "a" 1 2 w * o
+text "a" 1 2 series "b"
+text "a" 1 2 width 5
+text n 1 2 "a"
+text 1 2 n "a"
+text 1 2 "a" n
+text 1 2 s "a" s "b"
+text n "a" n 1 2 n
+text n 1 2 "a" e
+text "a" "b" 1 2
+text 1 2 3 "a"
+text 1 -1/2 3 "a"
+text 1 -1/2 "a"
+text 2024-01-01 5 "a"
+text 2024-01-01T12:30 5-1/2 (sarg1 "q") se
+text 2024-01-01 12:30 5 sarg2 sw
+xhighlight 1 2 red *
+xhighlight 1 2 red * o
+xhighlight 1 2 red cycle red
+xhighlight 1 2 red red
+xhighlight 1 2 #ff0000 *
+xhighlight 1 2 rgb 1 2 3 *
+xhighlight 1 2 rgb 1 2 3 * o * red
+xhighlight 1 2 rgb 1 2 300
+yhighlight 1-1/2 -2-1/2 ccblue
+yhighlight 1 -1/2 g
+yhighlight 1-1/2 g
+arrow 1 -1/2 3 4
+arrow 1-1/2 3 4 5
+arrow 1-1/2 3 4
+arrow 1-1/2-1/2 3 4 5
+arrow 1-1/2-1/2 3 4
+arrow 1/2-1/2-3-4
+arrow 1/2-1/2-3/4-4
+xtics 1-1/2 3
+xtics 0 1-1/2 3
+xtics 0,1:10
+xtics 0 , 1 10 , red
+xtics 0 1 10 , *
+xtics 0 1 10 ,, *
+xr 1-1/2
+xr 1 - 1/2
+xr 1--1/2
+xr 1-1/2-1/2
+xr 0:100
+xr 10:20
+xr 10 : 20
+xr 10:200
+xr 0 to 5
+xr 0 to to 5
+xr * auto
+xr **
+xr *:*
+xr 2024-01-01 2024-02-30
+xr 2024-01-01 10:20 *
+xr 2024-01-01T10:20:59 2024-02-29T23:59
+xmin 0000-01-01
+xmin 9999-12-31
+xmin 0001-01-01
+xmin 2024-00-10
+xmin 2024-01-00
+xmin 2023-02-29
+xmin 1900-02-29
+xmin 2000-02-29T00:00:01
+o * o *
+o * * o
+o * * * o
+o * * red
+* o
+cycle o
+* cycle o
+m * o cycle
+m cycle o *
+m
+m red
+o#0 *
+o#0 * line
+o#0 cycle line square
+line
+line o
+o line
+line#0
+line#3
+line * y 2 3
+line cycle o
+line o line
+y 2 3 line#2
+f "a" * * o
+f "a" *
+f *
+f cycle
+f "a" "b" cycle
+f "a"#3
+f "a" # 2 "b"
+f "a"#0
+s "a"#0
+s "a"#0 y 2
+s "a"#0 f "x"
+s " a\\t " "\\\\" "\\""
+s "a" cycle *
+s * cycle "a"
+s "a" * "b" cycle
+s (sarg1) (sarg2 "x") sarg1#2 (sarg3 "d" )
+s sarg3
+s sarg0
+s (sarg0 "a")
+s (sarg99999999999 "a")
+s ("a")
+s (sarg1 "a" "b")
+x 1 * 2 cycle
+x 1 cycle 2 *
+x "a b" 2#2 sarg1#2 *
+x * *
+x
+x #2
+x 1#123456
+x 1#12345678
+x 1#1234567
+x 99999999999
+lw 1 2 *
+lw *
+lw cycle 2
+lw
+skip 1 2 3
+skip *
+y 2 lw *
+y 2 skip *
+ignore $1 0 <
+ignore * $1 0 <
+ignore cycle $1 0 <
+ignore cycle o
+ignore * o
+ignore * * o
+ignore 1 2 * o
+ignore 1 2 cycle
+ignore \\pi
+ignore 1 +
+ignore 1 2 3
+ignore "a" "b" and
+ignore $x $y or "\\"q\\"" =
+ignore (sarg1 "d") 1.5 !=
+yexp $x
+xexp $y
+xexp * 1
+xexp cycle 1
+yexp * $1 1000 /
+yexp $1 2 3 + *
+yexp *
+yexp
+yexp 1 2 - 3
+yexp $1 2 * *
+yexp "a" 2.50 * 007 + 
+yexp 1 / 2
+yexp 8 $1 $2 //
+yexp 8 $1 $2 //\n
+yexp 8 $1 $2 // c\n + /
+start\n1 2\nend\n
+start\nend\n
+start\n\nend\n
+start\r\n1 2\r\nend\r\n
+start *\n1 2\nend\n
+start\n1 2\nend * \n
+start\t*\n1 2\nweekend\n
+start\n1 2\nendx\nEnd\n
+START\n1 2\nEND\nDATA\n3 4\nend\n
+start\n1 2\nend
+start 1\nend\n
+Start\n1\nEnd\ncmd "a" "b"
+cmd * "a" "b c" "\\"d\\""
+cmd "a" *
+cmd
+start\né\nend\n
+// c\ng
+g // c
+g //
+g {- a -} {- b\n-}
+g {- a
+g {--}
+g {-}
+g {
+t "abc
+t "abc\\"
+t "abc\\" g "x"
+t "abc\\\\"
+t "abc\\\\\\"
+t "a\\\\\\"b"
+t "a\\" "b
+t "a\nb"
+t ""
+t " "
+t "a" t ""
+xl " a " yl " b "
+l " a " "b"
+l "a"
+l sarg1 "b"
+t sarg1 xl sarg2
+out sarg2 font "Arial" font " "
+font sarg1
+fs 12 fs 0
+fs 99999999999
+w 6 h 3-1/2
+w -6 h -3-1/2
+w -1/2 h -4/6
+w 1/0
+w 3.5
+w 1 / 2
+w
+h 2147483648
+dpi 0
+dpi 1
+d1
+lw2red
+x1y2
+x1y 2
+xl2"a"
+x2l"a"
+x2"a"
+y2 y1 y2#2 y1 *
+y2 cycle
+y2#2 *
+y2#2 * o
+time
+tf "yyyy-mm-dd"
+tf "%H"
+tf "hh:mm"
+tf "yyy"
+tf "'abc"
+tf "'abc' \\\\d am/pm AMPM cc"
+tf ""
+isodate
+xf "hh:nn"
+xf "%.2f"
+xf "%"
+xf " "
+xf "mmmmm"
+yf "%g" yf ""
+svg
+ps eps
+ps
+eps
+postscript eps svg
+top ur
+above upperright bl bottomleft aboveright right ul br
+key
+nokey key
+legendcols 3 legendcols 0 rows 2
+cols
+sep "," ";" *
+sep *
+sep
+sep ""
+sep "a"#3 cycle
+, * tab ws *
+comma csv CSV,tab*ws
+csv cycle
+bs 2
+bs * 1/2
+bs 1-1/2 *
+bs * 2 *
+bs -1 y 2
+bs 0 y 2
+histogram bs 1 2
+hist fstep point xy lines
+hist#2 cycle
+dash
+dashed * solid nodash#3
+dashed cycle
+solid#2 *
+dt ".-" "_ " *
+dt * cycle
+dt ".-" cycle *
+dt ""
+dt "x"
+dt sarg1
+dt
+xticadd 5
+xticadd 5 " a "
+xticadd "a" 5
+xticadd "a"
+xticadd 5-1/2 "\\\\"
+addytick2 1 xtickadd2 "x" -1/2 addytic "b" 3
+xtics 0 1 2 xticlabels "a" "b" "c" y 2
+xtics 0 1 2 xticlabels "a" "b" y 2
+xtics 0 2/3 2 xticlabels "a" "b" "c" "d" y 2
+xtics 0 2/3 1 xticlabels "a" "b" y 2
+xtics 0 1 2 xticlabels "a" * y 2
+xtics 0 0 2 xticlabels "a" y 2
+xtics 0 0 2 y 2
+xstep 0 y 2
+xstep 1/2 y 2
+xtics 0 1 5 xstep 2 y 2
+xticlabels "a" y 2
+yticlabels "a" y 2
+xticlabels "a" xstep 2 y 2
+y2tics 0 1 2 y2ticlabels "a" "b" y 2
+x2tics 2 -1 0 x2ticlabels "a" "b" "c" y 2
+y 2 3 s "a" "b" red blue lw 1 2 o plus line scatter skip 0 1 f "a"
+y 2 3 s "a"
+y 2 *
+y 2 * red cycle
+y 2 3 4 red blue cycle o * s "a" "b" "c" ws * nodash solid dash
+y 2 3 o nomarker
+y 2 3 m nomark lw 7 *
+y 2 time xexp $1 2 +
+y 2 xexp $1 2 + ignore $y 0 >
+red green blue black orange ccblue ccgray ccmaroon ccgreen ccyellow cycle
+rgb 1 2 3 RGB 255 0 0 *
+rgb 256 0 0
+rgb 1 2
+#abcdef #ABCDEF * #12345g
+#12345
+lm 5 rm -1/2 lmargin 1-1/2
+colordata
+stdin
+gnuplot "a"
+gnuplot
+gnuplot "a" x
+g --- t "a" ----- t "b"
+---
+g ---
+--- ---
+g -- g
+-
+1
+"a"
+(
+sarg1
+auto
+to 5
+n
+cycle
+*
+q
+é
+\x0c
+\x00
+g g
+xy2
+xyy 2
+ylylim 0 1
+xlim2 0 1 x2r 1 2 ylimit2 * 1 y2lim 1 *
+xlow 1 xhigh 2 ylow 3 yhigh 4
+grid g gg
+ticsout outtics ticksout outticks
+ylow *
+ylow auto
+ylow cycle
+$1
+T12:30
+xmin 2024-01-01 T12:30:30
+xmin 2024-01-01T24:00
+xmin 2024-01-01T12:60
+xmin 2024-01-01T12:30:60
+xmin 2024-01-0112:30
+t "a"xl"b"s"c"#2"d"
+f "file.tsv"\nfont "Arial"\nw 6\nh 3-1/2 {- Rational numbers are used -}\nfs 8 {- fontsize -}\ndpi 300\nout "plot.png"\n\n{- data formats -}\nsep "," {- or -}\ntab\n,\n\nct "Chart Title"\n\nxl "X Axis Label"\nyl "Y Axis Label"\n\nx 1 {- x column -}\ny 2 {- y column -}\n{- Can also do it by name -}\n\ng {- grid -}\n\nSTART\n1 2\n3 4\nEND\n\nxr 0:100 {- x range -}\nxr :100\nxr 0:\nyr 0 to 10\n\n{- marker types -}\no + -\n\ns "Series 1" "Series 2"\n\nlw 2 {- line width -}\ndt ".-" "--" {- dash types -}\ntext "My Label" 10 20 {- place a text annotation (aliases: note annotation) -}\ntext 10 20 "My Label" {- string may also come last -}\ntext "My Label" 10 20 sw {- optional anchor: c n s e w ne nw se sw l r, in any position -}\ntext 2024-01-01T12:00 20 "My Label" {- date/time coordinates for time axes -}\narrow 10 20 30 35 {- draw an arrow annotation -}\nxhighlight 10 20 {- shade a background band between x=10 and x=20, light gray by default -}\nxhighlight 2024-01-01 2024-01-02T12:00 #ffe0e0 {- datetime bounds, optional color (aliases: highlightx xrect rectx) -}\nyhighlight 0 5 rgb 200 230 255 {- horizontal band (aliases: highlighty yrect recty) -}\n\n{- time axis settings -}\ntime\ntf "%Y-%m-%d"\ntf "yyyy-mm-ddThh:nn:ss" {- y m d h(24) c(12) n(minute) s ampm, case-insensitive -}\nxf "mmm d c ampm" {- Jan 5 9 pm, doubled letters zero pad -}\nisodate {- for "%Y-%m-%d" -}\n\n{- legend locations -}\ntop right ul upperleft ur upperright\n\n{- colors -}\n#000000 {- hex -}\nrgb 123 124 125 {- rgb -}\nred green blue black orange ccblue ccgray ccmaroon ccgreen ccyellow {- named -}\n
+start\n1 2\n3 4\nend\nstart\n5 6\n7 8\nend\nsep* " "\n\nxr 0:8\nyr 0:9\ns "series1"*\n
+start\n0\t0\n10\t10\nend\ntext "plain" 1 1\ntext "a" 2 2 s\ntext sw "b" 3 3\ntext "c" ne 4 4\ntext 5 5 c "d"\ntext 6 6 "e" w\ns "Series 1"\n
+ps eps\nstart\n1\t2\n2\t4\nend\n
+f* "test1.txt"\ns "Series 1" "Series 2" "Series 3"\nred rgb 0 255 0 cycle\nx * 1\ny 2 3 4\nxy line line\ncsv csv csv\nxlabel "X label"\nylabel "Y label"\n
+START\n1 2 3\n4 5 6\n7 8 9\nEND\nyexp $2 $3 +\nx 1 *\nout "expressions.png"\ns "My Series"\n
+start\n1 2 3\n4 5 6\n7 8 9\n10 11 12\nend\n\nignore $1 5 >\nx* 1 y 2\n
+\nstart*\n1 2 3\n3 4 4\nend\n\nx 1 * y 2 #2 3 #2\n
+start\n1 2 3\n4 5 6\n7 8 9\nend*\n\nignore $1 2 > $1 6 < and\nignore $1 2 < $1 6 > or\n
+svg\nstart\n1\t2\n2\t4\nend\n
+dpi 300\nw 6\nh 4\nSTART\n1 2\n3 4\nEND\n
+cmd "awk" "{ print $1, $2 }" "cmd_test_data.txt"\nsep " "\nout "cmd2.png"\n
+start\n1 2\n3 4\n5 6\nend\n\nignore $x 1.5 >\n
+start\n1 2\n3 4\nend\nout "plot1.png"\nws\n----\nstart\n5 6\n7 8\nend\nout "plot2.png"\nws\n
+cmd "awk" "BEGIN { print 3.1, 4.1; print 1.1, 2.1; print 5.1, 6.1 }"\nsep " "\nout "cmd.png"\n
+f "testdata.tsv"\n-\nt "My title" "X Label" "Y Label"\ng\n\n#004987\nskip 1\ns "series"\n
+t "My title"\n\nx 1\ny 2 3 f "data.csv" "data2.txt"\nline xy\ng\n\nxl (sarg2 "My label")\nyl (sarg1 "My y label")\n\n#004987\n\ns "series 1"\nskip 1 s "series 2"\n
+START\n1 2\n3 4\nEND\nxl sarg1\nyl (sarg2 "Default y label")\n
+svg\ndpi 300\nfont "Arial"\nfs 8\nout "plot.svg"\nSTART\n1 2\n3 4\nEND\n
+start\n1 2\n3 4\nend\nlw2red\n
+start\n1 2\n3 4\nend\nbinsize 5\n
+start\n1 2\n3 4\nend\nignore $1 \\foo\n
+start\n1 2\n3 4\nend\ngnuplot "set logscale y" "set key left"\n
+start\n1 2\n3 4\nend\ny 2 #2 #004987*\n
+start\n1 2\n3 4\nend\nh 3.5\n
+start\n1 2\n3 4\nend\nxr 0.5:1\n
+start\n1 2\n3 4\nend\ndt ".-" "--" *\n
+start\n1 2\n3 4\nend\nxr 10:20\n
+start\n1 2\n3 4\nend\nxr 0:100\n
+start\n1 2\n3 4\nend\ntext "a" 1 2 s "name"\n
+start\n1 2\n3 4\nend\ntext "a" 1 2 w 6\n
+start\n1 2\n3 4\nend\nxhighlight 1 2 red *\n
+start\n1 2\n3 4\nend\nxhighlight 1 2 red\n
+start\n1 2\n3 4\nend\nxr 1 -2/3\n
+start\n1 2\n3 4\nend\nxtics 1 -2/3 5\n
+start\n1 2\n3 4\nend\nlwred\n

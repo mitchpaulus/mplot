@@ -1,0 +1,15 @@
+ct "Bars of two series, with negative values"
+start
+1 5 -2
+2 7 -4
+3 -3 1
+
+5 6 -6
+6 2 3
+end*
+x 1* y 2 3
+histogram histogram
+ccyellow ccgray
+s "in" "out"
+yl "Flow"
+br

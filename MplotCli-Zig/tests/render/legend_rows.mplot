@@ -1,0 +1,9 @@
+ct "Two rows inside"
+f "data/waves.txt"*
+x 1* y 2 3 4 5
+line*
+red green blue black
+s "one" "two" "three" "four"
+legendrows 2
+bottomright
+yr -2 1

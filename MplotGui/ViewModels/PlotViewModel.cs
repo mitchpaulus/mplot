@@ -683,7 +683,8 @@ public class PlotViewModel : ViewModelBase
         AppendRange("yr", YRangeMin, YRangeMax);
         AppendRange("y2r", Y2RangeMin, Y2RangeMax);
 
-        builder.AppendLine($"dpi {DefaultDpi}");
+        // 'dpi' is the output resolution, which the listener takes as four times the default dpi.
+        builder.AppendLine($"dpi {DefaultDpi * 4}");
 
         if (!string.IsNullOrWhiteSpace(GnuplotLiterals))
         {

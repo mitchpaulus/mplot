@@ -1,0 +1,9 @@
+ct "One morning"
+f "data/building.tsv"
+x 1 y 2
+timeformat "%m/%d/%Y %I:%M %p"
+xformat "%H:%M"
+xmin 2026-03-02T06:00 xmax 2026-03-02T12:00
+line o
+yformat "%.0f kW"
+g

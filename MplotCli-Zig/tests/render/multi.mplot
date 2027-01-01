@@ -1,0 +1,15 @@
+ct "First of two"
+start
+1 2
+2 1
+end
+line
+out (sarg4 "multi_1.png")
+----
+ct "Second of two"
+start
+1 1
+2 2
+end
+line dashed
+out (sarg5 "multi_2.png")

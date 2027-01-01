@@ -1,0 +1,18 @@
+{- Markers that are larger than a band of rows, and one series that is larger than any bitmap. -}
+ct "Large markers"
+scatter#2
+y 2 3
+filledcircle plus
+blue red
+lw 24 180
+xr 0 6 yr 0 30
+nokey
+start*
+1 3 20
+2 8 20
+2.1 9 20
+3 15 20
+4 22 20
+5 27 20
+5 27 20
+end

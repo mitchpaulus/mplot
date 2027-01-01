@@ -1,0 +1,11 @@
+ct "Explicit tics"
+f "data/waves.txt"
+line
+xtics 0, 2, 10
+xticlabels "zero" "two" "four" "six" "eight" "ten"
+ytics -1:1/2:1
+yticlabels "low" * 
+yticlabels "-1/2" "mid" "1/2" "high"
+ticsout
+xticadd 3 "π" addytic "quarter" 1/4
+g

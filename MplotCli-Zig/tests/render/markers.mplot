@@ -1,0 +1,15 @@
+// Every marker, with its aliases
+title "Markers"
+xlabel "Position" ylabel "Row"
+x 1* y 2 3 4 5 6
+series "circle" "plus" "square" "filled circle" "filled square"
+o m plus marker square filledcircle fsquare
+black red blue green orange
+DATA
+0 1 2 3 4 5
+1 1.2 2.2 3.2 4.2 5.2
+2 1 2 3 4 5
+3 1.2 2.2 3.2 4.2 5.2
+end*
+yr 0:6 xr -1 to 4
+right

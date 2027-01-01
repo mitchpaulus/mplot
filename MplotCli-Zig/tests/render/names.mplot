@@ -1,0 +1,6 @@
+f "data/quoted.csv"
+skip 1
+x "Area (ft^2)"
+y "Load"
+fsquare
+xl "Area (ft^2)"

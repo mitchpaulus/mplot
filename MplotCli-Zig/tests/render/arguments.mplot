@@ -1,0 +1,11 @@
+ct (sarg2 "Title from the script")
+xl sarg1
+s (sarg3 "one") "two"
+start
+1 2 3
+2 3 2
+end*
+x 1* y 2 3
+line*
+dt "." "-"
+svg
